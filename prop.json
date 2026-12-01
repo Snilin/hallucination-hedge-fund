@@ -1,6 +1,6 @@
 {
  "started": "2026-08-21 08:00:00+00:00",
- "last_bar": "2026-11-30 16:00:00+00:00",
+ "last_bar": "2026-12-01 04:00:00+00:00",
  "closed_total": 32,
  "accounts": [
   {
@@ -70,7 +70,16 @@
    "losses": 8
   }
  ],
- "positions": [],
+ "positions": [
+  {
+   "coin": "DOGE",
+   "dir": "L",
+   "entry": 0.059283,
+   "stop": 0.05750451,
+   "tp": 0.06817545,
+   "bars": 0
+  }
+ ],
  "recent": [
   {
    "coin": "ADA",
