@@ -1,7 +1,7 @@
 {
  "t0": "2026-08-19 11:00:00+00:00",
- "ts": "2026-12-02 08:00:00+00:00",
- "equity": 776.6957782801688,
+ "ts": "2026-12-03 11:00:00+00:00",
+ "equity": 772.4932068731912,
  "events": [
   {
    "engine": 2,
@@ -3130,8 +3130,8 @@
    "stop_frac": 0.03,
    "opened": "2026-11-28 18:00:00+00:00",
    "open": true,
-   "cur": 0.003973,
-   "ts_check": "2026-12-02 08:00:00+00:00"
+   "cur": 0.00377,
+   "ts_check": "2026-12-03 11:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3142,8 +3142,8 @@
    "stop_frac": 0.03,
    "opened": "2026-11-29 00:00:00+00:00",
    "open": true,
-   "cur": 42.48,
-   "ts_check": "2026-12-02 08:00:00+00:00"
+   "cur": 39.36,
+   "ts_check": "2026-12-03 11:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3198,8 +3198,34 @@
    "stop": 0.12376480000000001,
    "stop_frac": 0.03,
    "opened": "2026-12-02 08:00:00+00:00",
+   "open": false,
+   "cur": 0.12016,
+   "closed": "2026-12-03 11:00:00+00:00",
+   "exit": 0.1238266824,
+   "R": -1.082,
+   "why": "STOP"
+  },
+  {
+   "engine": 2,
+   "coin": "DOGE",
+   "side": "S",
+   "entry": 0.057727,
+   "stop": 0.05945881,
+   "stop_frac": 0.03,
+   "opened": "2026-12-03 11:00:00+00:00",
    "open": true,
-   "cur": 0.12016
+   "cur": 0.057727
+  },
+  {
+   "engine": 2,
+   "coin": "JUP",
+   "side": "S",
+   "entry": 0.22809,
+   "stop": 0.2349327,
+   "stop_frac": 0.03,
+   "opened": "2026-12-03 11:00:00+00:00",
+   "open": true,
+   "cur": 0.22809
   }
  ],
  "closed": [
@@ -6365,10 +6391,25 @@
    "exit": 9.4192162545,
    "R": -1.076,
    "why": "STOP"
+  },
+  {
+   "engine": 2,
+   "coin": "FET",
+   "side": "S",
+   "entry": 0.12016,
+   "stop": 0.12376480000000001,
+   "stop_frac": 0.03,
+   "opened": "2026-12-02 08:00:00+00:00",
+   "open": false,
+   "cur": 0.12016,
+   "closed": "2026-12-03 11:00:00+00:00",
+   "exit": 0.1238266824,
+   "R": -1.082,
+   "why": "STOP"
   }
  ],
- "alt_scan": "2026-12-02 08:00:00+00:00",
- "alt_scan_bar": "2026-12-02 00:00:00+00:00",
+ "alt_scan": "2026-12-03 11:00:00+00:00",
+ "alt_scan_bar": "2026-12-03 00:00:00+00:00",
  "hist": [
   [
    "2026-08-19 11:00:00+00:00",
@@ -8813,30 +8854,13 @@
   [
    "2026-12-02 08:00:00+00:00",
    823.0319
+  ],
+  [
+   "2026-12-03 11:00:00+00:00",
+   832.0913
   ]
  ],
  "trade_log": [
-  {
-   "ts": "2026-09-12 14:00:00+00:00",
-   "engine": 2,
-   "coin": "AVAX",
-   "action": "open",
-   "note": "SHORT @7.4412 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-09-13 00:00:00+00:00",
-   "engine": 2,
-   "coin": "TAO",
-   "action": "open",
-   "note": "SHORT @232.7900 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-09-13 11:00:00+00:00",
-   "engine": 2,
-   "coin": "CRV",
-   "action": "close",
-   "note": "STOP -1.08R"
-  },
   {
    "ts": "2026-09-13 16:00:00+00:00",
    "engine": 2,
@@ -10915,55 +10939,76 @@
    "coin": "FET",
    "action": "open",
    "note": "SHORT @0.1202 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-03 11:00:00+00:00",
+   "engine": 2,
+   "coin": "FET",
+   "action": "close",
+   "note": "STOP -1.08R"
+  },
+  {
+   "ts": "2026-12-03 11:00:00+00:00",
+   "engine": 2,
+   "coin": "DOGE",
+   "action": "open",
+   "note": "SHORT @0.0577 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-03 11:00:00+00:00",
+   "engine": 2,
+   "coin": "JUP",
+   "action": "open",
+   "note": "SHORT @0.2281 stop +3% (12h clock)"
   }
  ],
  "watch": [
   {
-   "coin": "STBL",
+   "coin": "HYPE",
    "bulls": 3,
    "gap": 0.01,
    "veto": false
   },
   {
-   "coin": "DOGE",
+   "coin": "VVV",
    "bulls": 3,
-   "gap": 0.32,
-   "veto": false
-  },
-  {
-   "coin": "ZEC",
-   "bulls": 3,
-   "gap": 0.65,
+   "gap": 0.22,
    "veto": false
   },
   {
    "coin": "NEAR",
    "bulls": 3,
-   "gap": 1.04,
+   "gap": 0.58,
    "veto": false
   },
   {
-   "coin": "USELESS",
+   "coin": "CHIP",
    "bulls": 3,
-   "gap": 4.25,
+   "gap": 0.93,
    "veto": false
   },
   {
-   "coin": "JUP",
+   "coin": "BCH",
    "bulls": 4,
-   "gap": 0.26,
+   "gap": 0.04,
    "veto": false
   },
   {
-   "coin": "PONS",
+   "coin": "WIF",
    "bulls": 4,
-   "gap": 0.46,
+   "gap": 0.33,
    "veto": false
   },
   {
    "coin": "PUMP",
    "bulls": 4,
-   "gap": 1.13,
+   "gap": 1.41,
+   "veto": false
+  },
+  {
+   "coin": "PONS",
+   "bulls": 4,
+   "gap": 1.63,
    "veto": false
   }
  ]

@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-02 08:00:00+00:00",
+ "updated": "2026-12-03 11:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 823.0319,
- "realized": 776.6958,
- "pnl": -176.9681,
- "pnl_pct": -17.697,
+ "equity": 832.0913,
+ "realized": 772.4932,
+ "pnl": -167.9087,
+ "pnl_pct": -16.791,
  "gate_bull": false,
  "series": [
   [
@@ -2452,6 +2452,10 @@
   [
    "2026-12-02 08:00:00+00:00",
    823.0319
+  ],
+  [
+   "2026-12-03 11:00:00+00:00",
+   832.0913
   ]
  ],
  "arming": {
@@ -2459,75 +2463,75 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    5.275,
-    7.656,
-    9.747,
-    11.619,
-    13.173,
-    17.15
+    6.872,
+    8.487,
+    10.6,
+    12.095,
+    13.448,
+    17.351
    ]
   },
   "e1": {
    "BTC": {
-    "fast": 4,
-    "hot": true
+    "fast": 0,
+    "hot": false
    },
    "ETH": {
-    "fast": 2,
+    "fast": 0,
     "hot": false
    }
   },
   "e2": {
    "slots": 10,
-   "used": 3,
-   "last_scan": "2026-12-02 08:00:00+00:00",
+   "used": 4,
+   "last_scan": "2026-12-03 11:00:00+00:00",
    "watchlist": [
     {
-     "coin": "STBL",
+     "coin": "HYPE",
      "bulls": 3,
      "gap": 0.01,
      "veto": false
     },
     {
-     "coin": "DOGE",
+     "coin": "VVV",
      "bulls": 3,
-     "gap": 0.32,
-     "veto": false
-    },
-    {
-     "coin": "ZEC",
-     "bulls": 3,
-     "gap": 0.65,
+     "gap": 0.22,
      "veto": false
     },
     {
      "coin": "NEAR",
      "bulls": 3,
-     "gap": 1.04,
+     "gap": 0.58,
      "veto": false
     },
     {
-     "coin": "USELESS",
+     "coin": "CHIP",
      "bulls": 3,
-     "gap": 4.25,
+     "gap": 0.93,
      "veto": false
     },
     {
-     "coin": "JUP",
+     "coin": "BCH",
      "bulls": 4,
-     "gap": 0.26,
+     "gap": 0.04,
      "veto": false
     },
     {
-     "coin": "PONS",
+     "coin": "WIF",
      "bulls": 4,
-     "gap": 0.46,
+     "gap": 0.33,
      "veto": false
     },
     {
      "coin": "PUMP",
      "bulls": 4,
-     "gap": 1.13,
+     "gap": 1.41,
+     "veto": false
+    },
+    {
+     "coin": "PONS",
+     "bulls": 4,
+     "gap": 1.63,
      "veto": false
     }
    ]
@@ -2543,11 +2547,11 @@
   "worst": -1.09
  },
  "e2": {
-  "closed": 186,
-  "open": 3,
-  "win_pct": 16.1,
-  "avg_R": -0.189,
-  "tot_R": -35.17,
+  "closed": 187,
+  "open": 4,
+  "win_pct": 16.0,
+  "avg_R": -0.194,
+  "tot_R": -36.25,
   "best": 8.67,
   "worst": -2.36
  },
@@ -2558,8 +2562,8 @@
    "side": "S",
    "entry": 0.005929,
    "stop": 0.00610687,
-   "cur": 0.003973,
-   "unreal_R": 10.98,
+   "cur": 0.00377,
+   "unreal_R": 12.12,
    "since": "2026-11-28 18:00"
   },
   {
@@ -2568,31 +2572,32 @@
    "side": "S",
    "entry": 43.78,
    "stop": 45.0934,
-   "cur": 42.48,
-   "unreal_R": 0.97,
+   "cur": 39.36,
+   "unreal_R": 3.35,
    "since": "2026-11-29 00:00"
   },
   {
    "engine": 2,
-   "coin": "FET",
+   "coin": "DOGE",
    "side": "S",
-   "entry": 0.12016,
-   "stop": 0.12376480000000001,
-   "cur": 0.12016,
+   "entry": 0.057727,
+   "stop": 0.05945881,
+   "cur": 0.057727,
    "unreal_R": -0.02,
-   "since": "2026-12-02 08:00"
+   "since": "2026-12-03 11:00"
+  },
+  {
+   "engine": 2,
+   "coin": "JUP",
+   "side": "S",
+   "entry": 0.22809,
+   "stop": 0.2349327,
+   "cur": 0.22809,
+   "unreal_R": -0.02,
+   "since": "2026-12-03 11:00"
   }
  ],
  "closed": [
-  {
-   "engine": 2,
-   "coin": "BERA",
-   "side": "S",
-   "R": 8.651,
-   "why": "TIMEOUT",
-   "opened": "2026-10-16 12:00",
-   "closed": "2026-10-26 12:00"
-  },
   {
    "engine": 2,
    "coin": "VVV",
@@ -3123,30 +3128,18 @@
    "why": "STOP",
    "opened": "2026-11-28 18:00",
    "closed": "2026-12-01 10:00"
+  },
+  {
+   "engine": 2,
+   "coin": "FET",
+   "side": "S",
+   "R": -1.082,
+   "why": "STOP",
+   "opened": "2026-12-02 08:00",
+   "closed": "2026-12-03 11:00"
   }
  ],
  "trade_log": [
-  {
-   "ts": "2026-11-06 00:00:00+00:00",
-   "engine": 2,
-   "coin": "PURR",
-   "action": "open",
-   "note": "SHORT @0.1004 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-11-06 00:00:00+00:00",
-   "engine": 2,
-   "coin": "HYPE",
-   "action": "open",
-   "note": "SHORT @76.5920 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-11-06 00:00:00+00:00",
-   "engine": 2,
-   "coin": "SPX",
-   "action": "open",
-   "note": "SHORT @0.3407 stop +3% (12h clock)"
-  },
   {
    "ts": "2026-11-06 14:00:00+00:00",
    "engine": 2,
@@ -3545,6 +3538,27 @@
    "coin": "FET",
    "action": "open",
    "note": "SHORT @0.1202 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-03 11:00:00+00:00",
+   "engine": 2,
+   "coin": "FET",
+   "action": "close",
+   "note": "STOP -1.08R"
+  },
+  {
+   "ts": "2026-12-03 11:00:00+00:00",
+   "engine": 2,
+   "coin": "DOGE",
+   "action": "open",
+   "note": "SHORT @0.0577 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-03 11:00:00+00:00",
+   "engine": 2,
+   "coin": "JUP",
+   "action": "open",
+   "note": "SHORT @0.2281 stop +3% (12h clock)"
   }
  ]
 }
