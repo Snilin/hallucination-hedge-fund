@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-04 07:00:00+00:00",
+ "updated": "2026-12-04 16:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 829.5671,
+ "equity": 838.6796,
  "realized": 768.2857,
- "pnl": -170.4329,
- "pnl_pct": -17.043,
+ "pnl": -161.3204,
+ "pnl_pct": -16.132,
  "gate_bull": false,
  "series": [
   [
@@ -2460,6 +2460,10 @@
   [
    "2026-12-04 07:00:00+00:00",
    829.5671
+  ],
+  [
+   "2026-12-04 16:00:00+00:00",
+   838.6796
   ]
  ],
  "arming": {
@@ -2467,12 +2471,12 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    12.234,
-    12.575,
-    14.889,
-    15.503,
-    16.262,
-    19.591
+    14.049,
+    14.191,
+    16.599,
+    16.97,
+    17.531,
+    20.66
    ]
   },
   "e1": {
@@ -2487,37 +2491,31 @@
   },
   "e2": {
    "slots": 10,
-   "used": 3,
-   "last_scan": "2026-12-04 07:00:00+00:00",
+   "used": 5,
+   "last_scan": "2026-12-04 16:00:00+00:00",
    "watchlist": [
     {
-     "coin": "SKY",
+     "coin": "PAXG",
      "bulls": 3,
-     "gap": 0.44,
+     "gap": 0.01,
+     "veto": false
+    },
+    {
+     "coin": "WIF",
+     "bulls": 3,
+     "gap": 0.02,
+     "veto": false
+    },
+    {
+     "coin": "CASHCAT",
+     "bulls": 3,
+     "gap": 0.07,
      "veto": false
     },
     {
      "coin": "STRK",
-     "bulls": 3,
-     "gap": 2.48,
-     "veto": false
-    },
-    {
-     "coin": "PAXG",
      "bulls": 4,
-     "gap": 0.12,
-     "veto": false
-    },
-    {
-     "coin": "ZEC",
-     "bulls": 4,
-     "gap": 0.31,
-     "veto": false
-    },
-    {
-     "coin": "USELESS",
-     "bulls": 4,
-     "gap": 0.63,
+     "gap": 1.06,
      "veto": false
     }
    ]
@@ -2534,7 +2532,7 @@
  },
  "e2": {
   "closed": 188,
-  "open": 3,
+  "open": 5,
   "win_pct": 16.0,
   "avg_R": -0.199,
   "tot_R": -37.34,
@@ -2548,8 +2546,8 @@
    "side": "S",
    "entry": 0.005929,
    "stop": 0.00610687,
-   "cur": 0.00379,
-   "unreal_R": 12.01,
+   "cur": 0.003651,
+   "unreal_R": 12.79,
    "since": "2026-11-28 18:00"
   },
   {
@@ -2558,8 +2556,8 @@
    "side": "S",
    "entry": 43.78,
    "stop": 45.0934,
-   "cur": 39.78,
-   "unreal_R": 3.03,
+   "cur": 38.693,
+   "unreal_R": 3.85,
    "since": "2026-11-29 00:00"
   },
   {
@@ -2568,9 +2566,29 @@
    "side": "S",
    "entry": 0.057727,
    "stop": 0.05945881,
-   "cur": 0.056105,
-   "unreal_R": 0.92,
+   "cur": 0.05472,
+   "unreal_R": 1.72,
    "since": "2026-12-03 11:00"
+  },
+  {
+   "engine": 2,
+   "coin": "SKY",
+   "side": "S",
+   "entry": 0.047222,
+   "stop": 0.04863866,
+   "cur": 0.047222,
+   "unreal_R": -0.02,
+   "since": "2026-12-04 16:00"
+  },
+  {
+   "engine": 2,
+   "coin": "USELESS",
+   "side": "S",
+   "entry": 0.079382,
+   "stop": 0.08176346,
+   "cur": 0.079382,
+   "unreal_R": -0.02,
+   "since": "2026-12-04 16:00"
   }
  ],
  "closed": [
@@ -3119,20 +3137,6 @@
   {
    "ts": "2026-11-06 14:00:00+00:00",
    "engine": 2,
-   "coin": "ZRO",
-   "action": "close",
-   "note": "STOP -1.09R"
-  },
-  {
-   "ts": "2026-11-06 14:00:00+00:00",
-   "engine": 2,
-   "coin": "kBONK",
-   "action": "close",
-   "note": "STOP -1.09R"
-  },
-  {
-   "ts": "2026-11-06 14:00:00+00:00",
-   "engine": 2,
    "coin": "HYPE",
    "action": "close",
    "note": "STOP -1.09R"
@@ -3535,6 +3539,20 @@
    "coin": "JUP",
    "action": "close",
    "note": "STOP -1.09R"
+  },
+  {
+   "ts": "2026-12-04 16:00:00+00:00",
+   "engine": 2,
+   "coin": "SKY",
+   "action": "open",
+   "note": "SHORT @0.0472 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-04 16:00:00+00:00",
+   "engine": 2,
+   "coin": "USELESS",
+   "action": "open",
+   "note": "SHORT @0.0794 stop +3% (12h clock)"
   }
  ]
 }
