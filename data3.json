@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-14 04:00:00+00:00",
+ "updated": "2026-12-14 22:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 856.2715,
- "realized": 820.9205,
- "pnl": -143.7285,
- "pnl_pct": -14.373,
+ "equity": 868.8542,
+ "realized": 830.2374,
+ "pnl": -131.1458,
+ "pnl_pct": -13.115,
  "gate_bull": false,
  "series": [
   [
@@ -2544,6 +2544,10 @@
   [
    "2026-12-14 04:00:00+00:00",
    856.2715
+  ],
+  [
+   "2026-12-14 22:00:00+00:00",
+   868.8542
   ]
  ],
  "arming": {
@@ -2551,12 +2555,12 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    10.585,
-    14.435,
-    17.971,
-    21.139,
-    23.808,
-    31.36
+    10.784,
+    14.297,
+    17.838,
+    20.862,
+    23.492,
+    31.205
    ]
   },
   "e1": {
@@ -2565,31 +2569,37 @@
     "hot": false
    },
    "ETH": {
-    "fast": 6,
-    "hot": true
+    "fast": 0,
+    "hot": false
    }
   },
   "e2": {
    "slots": 10,
-   "used": 4,
-   "last_scan": "2026-12-14 04:00:00+00:00",
+   "used": 2,
+   "last_scan": "2026-12-14 22:00:00+00:00",
    "watchlist": [
     {
-     "coin": "ENA",
+     "coin": "TRUMP",
      "bulls": 3,
-     "gap": 0.51,
+     "gap": 0.61,
      "veto": false
     },
     {
-     "coin": "XLM",
+     "coin": "ENA",
      "bulls": 4,
-     "gap": 0.15,
+     "gap": 0.12,
+     "veto": false
+    },
+    {
+     "coin": "BSV",
+     "bulls": 4,
+     "gap": 0.58,
      "veto": false
     },
     {
      "coin": "LTC",
      "bulls": 4,
-     "gap": 1.44,
+     "gap": 1.07,
      "veto": false
     }
    ]
@@ -2605,33 +2615,23 @@
   "worst": -1.09
  },
  "e2": {
-  "closed": 199,
-  "open": 4,
-  "win_pct": 16.6,
-  "avg_R": -0.119,
-  "tot_R": -23.62,
+  "closed": 201,
+  "open": 2,
+  "win_pct": 16.9,
+  "avg_R": -0.106,
+  "tot_R": -21.34,
   "best": 10.12,
   "worst": -2.36
  },
  "open_positions": [
   {
    "engine": 2,
-   "coin": "SKY",
-   "side": "S",
-   "entry": 0.047222,
-   "stop": 0.04863866,
-   "cur": 0.043487,
-   "unreal_R": 2.62,
-   "since": "2026-12-04 16:00"
-  },
-  {
-   "engine": 2,
    "coin": "ZEC",
    "side": "S",
    "entry": 817.8,
    "stop": 842.334,
-   "cur": 711.36,
-   "unreal_R": 4.32,
+   "cur": 660.44,
+   "unreal_R": 6.4,
    "since": "2026-12-07 03:00"
   },
   {
@@ -2640,40 +2640,12 @@
    "side": "S",
    "entry": 0.006176,
    "stop": 0.00636128,
-   "cur": 0.005859,
-   "unreal_R": 1.69,
+   "cur": 0.005634,
+   "unreal_R": 2.91,
    "since": "2026-12-09 02:00"
-  },
-  {
-   "engine": 2,
-   "coin": "GRASS",
-   "side": "S",
-   "entry": 0.31188,
-   "stop": 0.3212364,
-   "cur": 0.31188,
-   "unreal_R": -0.02,
-   "since": "2026-12-14 04:00"
   }
  ],
  "closed": [
-  {
-   "engine": 2,
-   "coin": "GRASS",
-   "side": "S",
-   "R": -1.091,
-   "why": "STOP",
-   "opened": "2026-10-30 05:00",
-   "closed": "2026-10-30 12:00"
-  },
-  {
-   "engine": 2,
-   "coin": "MORPHO",
-   "side": "S",
-   "R": 4.972,
-   "why": "TIMEOUT",
-   "opened": "2026-10-20 14:00",
-   "closed": "2026-10-30 18:00"
-  },
   {
    "engine": 2,
    "coin": "NIL",
@@ -3195,23 +3167,27 @@
    "why": "TIMEOUT",
    "opened": "2026-12-03 11:00",
    "closed": "2026-12-13 13:00"
+  },
+  {
+   "engine": 2,
+   "coin": "SKY",
+   "side": "S",
+   "R": 3.374,
+   "why": "TIMEOUT",
+   "opened": "2026-12-04 16:00",
+   "closed": "2026-12-14 22:00"
+  },
+  {
+   "engine": 2,
+   "coin": "GRASS",
+   "side": "S",
+   "R": -1.086,
+   "why": "STOP",
+   "opened": "2026-12-14 04:00",
+   "closed": "2026-12-14 22:00"
   }
  ],
  "trade_log": [
-  {
-   "ts": "2026-11-14 03:00:00+00:00",
-   "engine": 2,
-   "coin": "GRAM",
-   "action": "open",
-   "note": "SHORT @1.0923 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-11-14 16:00:00+00:00",
-   "engine": 2,
-   "coin": "ICP",
-   "action": "open",
-   "note": "SHORT @2.3959 stop +3% (12h clock)"
-  },
   {
    "ts": "2026-11-15 16:00:00+00:00",
    "engine": 2,
@@ -3617,6 +3593,20 @@
    "coin": "GRASS",
    "action": "open",
    "note": "SHORT @0.3119 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-14 22:00:00+00:00",
+   "engine": 2,
+   "coin": "SKY",
+   "action": "close",
+   "note": "TIMEOUT +3.37R"
+  },
+  {
+   "ts": "2026-12-14 22:00:00+00:00",
+   "engine": 2,
+   "coin": "GRASS",
+   "action": "close",
+   "note": "STOP -1.09R"
   }
  ]
 }
