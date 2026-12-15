@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-14 22:00:00+00:00",
+ "updated": "2026-12-15 16:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 868.8542,
+ "equity": 881.1026,
  "realized": 830.2374,
- "pnl": -131.1458,
- "pnl_pct": -13.115,
+ "pnl": -118.8974,
+ "pnl_pct": -11.89,
  "gate_bull": false,
  "series": [
   [
@@ -2548,6 +2548,10 @@
   [
    "2026-12-14 22:00:00+00:00",
    868.8542
+  ],
+  [
+   "2026-12-15 16:00:00+00:00",
+   881.1026
   ]
  ],
  "arming": {
@@ -2555,12 +2559,12 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    10.784,
-    14.297,
-    17.838,
-    20.862,
-    23.492,
-    31.205
+    12.41,
+    15.384,
+    19.003,
+    21.687,
+    24.121,
+    31.802
    ]
   },
   "e1": {
@@ -2575,31 +2579,25 @@
   },
   "e2": {
    "slots": 10,
-   "used": 2,
-   "last_scan": "2026-12-14 22:00:00+00:00",
+   "used": 4,
+   "last_scan": "2026-12-15 16:00:00+00:00",
    "watchlist": [
     {
-     "coin": "TRUMP",
+     "coin": "TRX",
      "bulls": 3,
-     "gap": 0.61,
-     "veto": false
-    },
-    {
-     "coin": "ENA",
-     "bulls": 4,
-     "gap": 0.12,
-     "veto": false
-    },
-    {
-     "coin": "BSV",
-     "bulls": 4,
-     "gap": 0.58,
+     "gap": 0.16,
      "veto": false
     },
     {
      "coin": "LTC",
      "bulls": 4,
-     "gap": 1.07,
+     "gap": 0.3,
+     "veto": false
+    },
+    {
+     "coin": "ENA",
+     "bulls": 4,
+     "gap": 0.79,
      "veto": false
     }
    ]
@@ -2616,7 +2614,7 @@
  },
  "e2": {
   "closed": 201,
-  "open": 2,
+  "open": 4,
   "win_pct": 16.9,
   "avg_R": -0.106,
   "tot_R": -21.34,
@@ -2630,8 +2628,8 @@
    "side": "S",
    "entry": 817.8,
    "stop": 842.334,
-   "cur": 660.44,
-   "unreal_R": 6.4,
+   "cur": 611.78,
+   "unreal_R": 8.38,
    "since": "2026-12-07 03:00"
   },
   {
@@ -2640,9 +2638,29 @@
    "side": "S",
    "entry": 0.006176,
    "stop": 0.00636128,
-   "cur": 0.005634,
-   "unreal_R": 2.91,
+   "cur": 0.005448,
+   "unreal_R": 3.91,
    "since": "2026-12-09 02:00"
+  },
+  {
+   "engine": 2,
+   "coin": "kPEPE",
+   "side": "S",
+   "entry": 0.003498,
+   "stop": 0.00360294,
+   "cur": 0.003498,
+   "unreal_R": -0.02,
+   "since": "2026-12-15 16:00"
+  },
+  {
+   "engine": 2,
+   "coin": "STBL",
+   "side": "S",
+   "entry": 0.016186,
+   "stop": 0.01667158,
+   "cur": 0.016186,
+   "unreal_R": -0.02,
+   "since": "2026-12-15 16:00"
   }
  ],
  "closed": [
@@ -3189,20 +3207,6 @@
  ],
  "trade_log": [
   {
-   "ts": "2026-11-15 16:00:00+00:00",
-   "engine": 2,
-   "coin": "INIT",
-   "action": "close",
-   "note": "STOP -2.36R"
-  },
-  {
-   "ts": "2026-11-16 01:00:00+00:00",
-   "engine": 2,
-   "coin": "XRP",
-   "action": "close",
-   "note": "TIMEOUT +6.68R"
-  },
-  {
    "ts": "2026-11-16 01:00:00+00:00",
    "engine": 2,
    "coin": "BCH",
@@ -3607,6 +3611,20 @@
    "coin": "GRASS",
    "action": "close",
    "note": "STOP -1.09R"
+  },
+  {
+   "ts": "2026-12-15 16:00:00+00:00",
+   "engine": 2,
+   "coin": "kPEPE",
+   "action": "open",
+   "note": "SHORT @0.0035 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-15 16:00:00+00:00",
+   "engine": 2,
+   "coin": "STBL",
+   "action": "open",
+   "note": "SHORT @0.0162 stop +3% (12h clock)"
   }
  ]
 }
