@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-17 07:00:00+00:00",
+ "updated": "2026-12-17 14:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 850.8342,
+ "equity": 850.2037,
  "realized": 842.6935,
- "pnl": -149.1658,
- "pnl_pct": -14.917,
+ "pnl": -149.7963,
+ "pnl_pct": -14.98,
  "gate_bull": false,
  "series": [
   [
@@ -2568,6 +2568,10 @@
   [
    "2026-12-17 07:00:00+00:00",
    850.8342
+  ],
+  [
+   "2026-12-17 14:00:00+00:00",
+   850.2037
   ]
  ],
  "arming": {
@@ -2575,69 +2579,57 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    13.511,
-    16.509,
-    20.253,
-    22.797,
-    25.105,
-    32.947
+    12.734,
+    16.01,
+    19.738,
+    22.436,
+    24.835,
+    32.819
    ]
   },
   "e1": {
    "BTC": {
-    "fast": 1,
+    "fast": 2,
     "hot": false
    },
    "ETH": {
-    "fast": 1,
-    "hot": false
+    "fast": 4,
+    "hot": true
    }
   },
   "e2": {
    "slots": 10,
    "used": 2,
-   "last_scan": "2026-12-17 00:00:00+00:00",
+   "last_scan": "2026-12-17 14:00:00+00:00",
    "watchlist": [
+    {
+     "coin": "kFLOKI",
+     "bulls": 3,
+     "gap": 0.47,
+     "veto": false
+    },
+    {
+     "coin": "PUMP",
+     "bulls": 3,
+     "gap": 0.63,
+     "veto": false
+    },
     {
      "coin": "STRK",
      "bulls": 3,
-     "gap": 0.76,
-     "veto": false
-    },
-    {
-     "coin": "ENA",
-     "bulls": 3,
-     "gap": 1.01,
-     "veto": false
-    },
-    {
-     "coin": "TRUMP",
-     "bulls": 3,
-     "gap": 1.47,
-     "veto": false
-    },
-    {
-     "coin": "LIT",
-     "bulls": 4,
-     "gap": 0.1,
-     "veto": false
-    },
-    {
-     "coin": "ALGO",
-     "bulls": 4,
-     "gap": 0.18,
+     "gap": 0.79,
      "veto": false
     },
     {
      "coin": "TRX",
      "bulls": 4,
-     "gap": 0.21,
+     "gap": 0.01,
      "veto": false
     },
     {
-     "coin": "CC",
+     "coin": "TRUMP",
      "bulls": 4,
-     "gap": 0.62,
+     "gap": 1.42,
      "veto": false
     }
    ]
@@ -2668,8 +2660,8 @@
    "side": "S",
    "entry": 0.006176,
    "stop": 0.00636128,
-   "cur": 0.005725,
-   "unreal_R": 2.42,
+   "cur": 0.005776,
+   "unreal_R": 2.14,
    "since": "2026-12-09 02:00"
   },
   {
@@ -2678,8 +2670,8 @@
    "side": "S",
    "entry": 0.016186,
    "stop": 0.01667158,
-   "cur": 0.016412,
-   "unreal_R": -0.48,
+   "cur": 0.016351,
+   "unreal_R": -0.36,
    "since": "2026-12-15 16:00"
   }
  ],
