@@ -1,6 +1,6 @@
 {
  "t0": "2026-08-19 11:00:00+00:00",
- "ts": "2026-12-18 11:00:00+00:00",
+ "ts": "2026-12-18 17:00:00+00:00",
  "equity": 842.6934913457419,
  "events": [
   {
@@ -3362,8 +3362,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-09 02:00:00+00:00",
    "open": true,
-   "cur": 0.005848,
-   "ts_check": "2026-12-18 11:00:00+00:00"
+   "cur": 0.005983,
+   "ts_check": "2026-12-18 17:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3451,8 +3451,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-15 16:00:00+00:00",
    "open": true,
-   "cur": 0.015705,
-   "ts_check": "2026-12-18 11:00:00+00:00"
+   "cur": 0.015972,
+   "ts_check": "2026-12-18 17:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3483,6 +3483,17 @@
    "exit": 0.096240826365,
    "R": -1.1,
    "why": "STOP"
+  },
+  {
+   "engine": 2,
+   "coin": "TRUMP",
+   "side": "S",
+   "entry": 0.7531,
+   "stop": 0.775693,
+   "stop_frac": 0.03,
+   "opened": "2026-12-18 17:00:00+00:00",
+   "open": true,
+   "cur": 0.7531
   }
  ],
  "closed": [
@@ -6944,8 +6955,8 @@
    "why": "TIMEOUT"
   }
  ],
- "alt_scan": "2026-12-18 05:00:00+00:00",
- "alt_scan_bar": "2026-12-18 00:00:00+00:00",
+ "alt_scan": "2026-12-18 17:00:00+00:00",
+ "alt_scan_bar": "2026-12-18 12:00:00+00:00",
  "hist": [
   [
    "2026-08-19 11:00:00+00:00",
@@ -9526,16 +9537,13 @@
   [
    "2026-12-18 11:00:00+00:00",
    854.1718
+  ],
+  [
+   "2026-12-18 17:00:00+00:00",
+   848.7077
   ]
  ],
  "trade_log": [
-  {
-   "ts": "2026-09-24 09:00:00+00:00",
-   "engine": 2,
-   "coin": "SPX",
-   "action": "close",
-   "note": "STOP -1.08R"
-  },
   {
    "ts": "2026-09-24 09:00:00+00:00",
    "engine": 2,
@@ -11628,55 +11636,62 @@
    "coin": "ZEC",
    "action": "close",
    "note": "TIMEOUT +6.38R"
+  },
+  {
+   "ts": "2026-12-18 17:00:00+00:00",
+   "engine": 2,
+   "coin": "TRUMP",
+   "action": "open",
+   "note": "SHORT @0.7531 stop +3% (12h clock)"
   }
  ],
  "watch": [
   {
-   "coin": "AVAX",
-   "bulls": 3,
-   "gap": 0.17,
-   "veto": false
-  },
-  {
-   "coin": "AERO",
+   "coin": "XMR",
    "bulls": 3,
    "gap": 0.19,
    "veto": false
   },
   {
-   "coin": "TRX",
+   "coin": "AVAX",
    "bulls": 3,
-   "gap": 0.28,
+   "gap": 0.29,
    "veto": false
   },
   {
-   "coin": "WLD",
+   "coin": "MON",
    "bulls": 3,
-   "gap": 0.35,
-   "veto": false
-  },
-  {
-   "coin": "STRK",
-   "bulls": 3,
-   "gap": 0.66,
-   "veto": false
-  },
-  {
-   "coin": "TRUMP",
-   "bulls": 3,
-   "gap": 0.75,
+   "gap": 0.56,
    "veto": false
   },
   {
    "coin": "TAO",
    "bulls": 3,
-   "gap": 0.92,
+   "gap": 0.81,
    "veto": false
   },
   {
-   "coin": "AAVE",
+   "coin": "AERO",
    "bulls": 3,
-   "gap": 0.94,
+   "gap": 2.4,
+   "veto": false
+  },
+  {
+   "coin": "WLD",
+   "bulls": 3,
+   "gap": 2.79,
+   "veto": false
+  },
+  {
+   "coin": "STRK",
+   "bulls": 4,
+   "gap": 0.1,
+   "veto": false
+  },
+  {
+   "coin": "TRX",
+   "bulls": 4,
+   "gap": 0.24,
    "veto": false
   }
  ]
