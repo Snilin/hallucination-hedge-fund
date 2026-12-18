@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-17 23:00:00+00:00",
+ "updated": "2026-12-18 05:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 847.4714,
+ "equity": 849.0213,
  "realized": 842.6935,
- "pnl": -152.5286,
- "pnl_pct": -15.253,
+ "pnl": -150.9787,
+ "pnl_pct": -15.098,
  "gate_bull": false,
  "series": [
   [
@@ -2580,6 +2580,10 @@
   [
    "2026-12-17 23:00:00+00:00",
    847.4714
+  ],
+  [
+   "2026-12-18 05:00:00+00:00",
+   849.0213
   ]
  ],
  "arming": {
@@ -2587,18 +2591,18 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    11.515,
-    15.128,
-    18.818,
-    21.738,
-    24.282,
-    32.479
+    11.395,
+    14.979,
+    18.666,
+    21.607,
+    24.173,
+    32.443
    ]
   },
   "e1": {
    "BTC": {
-    "fast": 4,
-    "hot": true
+    "fast": 0,
+    "hot": false
    },
    "ETH": {
     "fast": 6,
@@ -2608,36 +2612,54 @@
   "e2": {
    "slots": 10,
    "used": 2,
-   "last_scan": "2026-12-17 14:00:00+00:00",
+   "last_scan": "2026-12-18 05:00:00+00:00",
    "watchlist": [
     {
-     "coin": "kFLOKI",
+     "coin": "AVAX",
      "bulls": 3,
-     "gap": 0.47,
+     "gap": 0.17,
      "veto": false
     },
     {
-     "coin": "PUMP",
+     "coin": "AERO",
      "bulls": 3,
-     "gap": 0.63,
+     "gap": 0.19,
+     "veto": false
+    },
+    {
+     "coin": "TRX",
+     "bulls": 3,
+     "gap": 0.28,
+     "veto": false
+    },
+    {
+     "coin": "WLD",
+     "bulls": 3,
+     "gap": 0.35,
      "veto": false
     },
     {
      "coin": "STRK",
      "bulls": 3,
-     "gap": 0.79,
-     "veto": false
-    },
-    {
-     "coin": "TRX",
-     "bulls": 4,
-     "gap": 0.01,
+     "gap": 0.66,
      "veto": false
     },
     {
      "coin": "TRUMP",
-     "bulls": 4,
-     "gap": 1.42,
+     "bulls": 3,
+     "gap": 0.75,
+     "veto": false
+    },
+    {
+     "coin": "TAO",
+     "bulls": 3,
+     "gap": 0.92,
+     "veto": false
+    },
+    {
+     "coin": "AAVE",
+     "bulls": 3,
+     "gap": 0.94,
      "veto": false
     }
    ]
@@ -2668,8 +2690,8 @@
    "side": "S",
    "entry": 0.006176,
    "stop": 0.00636128,
-   "cur": 0.005953,
-   "unreal_R": 1.19,
+   "cur": 0.005981,
+   "unreal_R": 1.03,
    "since": "2026-12-09 02:00"
   },
   {
@@ -2678,8 +2700,8 @@
    "side": "S",
    "entry": 0.016186,
    "stop": 0.01667158,
-   "cur": 0.016202,
-   "unreal_R": -0.05,
+   "cur": 0.01595,
+   "unreal_R": 0.47,
    "since": "2026-12-15 16:00"
   }
  ],
