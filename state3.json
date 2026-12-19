@@ -1,6 +1,6 @@
 {
  "t0": "2026-08-19 11:00:00+00:00",
- "ts": "2026-12-19 07:00:00+00:00",
+ "ts": "2026-12-19 14:00:00+00:00",
  "equity": 833.2187183219633,
  "events": [
   {
@@ -3455,8 +3455,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-15 16:00:00+00:00",
    "open": true,
-   "cur": 0.015622,
-   "ts_check": "2026-12-19 07:00:00+00:00"
+   "cur": 0.015194,
+   "ts_check": "2026-12-19 14:00:00+00:00"
   },
   {
    "engine": 2,
@@ -6996,8 +6996,8 @@
    "why": "STOP"
   }
  ],
- "alt_scan": "2026-12-19 01:00:00+00:00",
- "alt_scan_bar": "2026-12-19 00:00:00+00:00",
+ "alt_scan": "2026-12-19 14:00:00+00:00",
+ "alt_scan_bar": "2026-12-19 12:00:00+00:00",
  "hist": [
   [
    "2026-08-19 11:00:00+00:00",
@@ -9594,6 +9594,10 @@
   [
    "2026-12-19 07:00:00+00:00",
    837.9812
+  ],
+  [
+   "2026-12-19 14:00:00+00:00",
+   841.6533
   ]
  ],
  "trade_log": [
@@ -11700,51 +11704,51 @@
  ],
  "watch": [
   {
-   "coin": "ADA",
+   "coin": "HBAR",
    "bulls": 3,
-   "gap": 0.31,
+   "gap": 0.1,
    "veto": false
   },
   {
-   "coin": "XMR",
+   "coin": "DOGE",
    "bulls": 3,
-   "gap": 0.41,
+   "gap": 0.28,
+   "veto": false
+  },
+  {
+   "coin": "TRUMP",
+   "bulls": 3,
+   "gap": 0.49,
+   "veto": false
+  },
+  {
+   "coin": "WIF",
+   "bulls": 3,
+   "gap": 0.94,
    "veto": false
   },
   {
    "coin": "EIGEN",
    "bulls": 3,
-   "gap": 0.61,
+   "gap": 1.96,
    "veto": false
   },
   {
-   "coin": "ETHFI",
+   "coin": "SUI",
    "bulls": 3,
-   "gap": 0.98,
+   "gap": 1.97,
    "veto": false
   },
   {
-   "coin": "LINK",
-   "bulls": 3,
-   "gap": 1.39,
-   "veto": false
-  },
-  {
-   "coin": "VIRTUAL",
-   "bulls": 3,
-   "gap": 3.68,
-   "veto": false
-  },
-  {
-   "coin": "AVAX",
+   "coin": "XMR",
    "bulls": 4,
-   "gap": 0.23,
+   "gap": 0.1,
    "veto": false
   },
   {
-   "coin": "ARB",
+   "coin": "CASHCAT",
    "bulls": 4,
-   "gap": 0.28,
+   "gap": 0.4,
    "veto": false
   }
  ]
