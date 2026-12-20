@@ -1,14 +1,14 @@
 {
  "started": "2026-08-21 08:00:00+00:00",
- "last_bar": "2026-12-20 08:00:00+00:00",
- "closed_total": 34,
+ "last_bar": "2026-12-20 12:00:00+00:00",
+ "closed_total": 35,
  "accounts": [
   {
    "name": "BrightFunded-50bp",
    "firm": "BrightFunded",
    "risk": 0.005,
-   "equity": 1.04223,
-   "pnl_pct": 4.22,
+   "equity": 1.03674,
+   "pnl_pct": 3.67,
    "phase": 0,
    "phases": 2,
    "target": [
@@ -18,14 +18,14 @@
    "max_dd": 0.1,
    "status": "active",
    "wins": 10,
-   "losses": 24
+   "losses": 25
   },
   {
    "name": "BrightFunded-75bp",
    "firm": "BrightFunded",
    "risk": 0.0075,
-   "equity": 1.06236,
-   "pnl_pct": 6.24,
+   "equity": 1.05397,
+   "pnl_pct": 5.4,
    "phase": 1,
    "phases": 2,
    "target": [
@@ -35,7 +35,7 @@
    "max_dd": 0.1,
    "status": "active",
    "wins": 10,
-   "losses": 24
+   "losses": 25
   },
   {
    "name": "Breakout-50bp",
@@ -77,7 +77,7 @@
    "entry": 7.7597,
    "stop": 7.526908999999999,
    "tp": 8.923654999999998,
-   "bars": 10
+   "bars": 11
   },
   {
    "coin": "ETH",
@@ -85,25 +85,18 @@
    "entry": 1557.8,
    "stop": 1511.0659999999998,
    "tp": 1791.4699999999998,
-   "bars": 8
+   "bars": 9
   },
   {
-   "coin": "DOGE",
+   "coin": "SOL",
    "dir": "L",
-   "entry": 0.050308,
-   "stop": 0.04879876,
-   "tp": 0.057854199999999995,
-   "bars": 5
+   "entry": 59.967,
+   "stop": 58.167989999999996,
+   "tp": 68.96204999999999,
+   "bars": 0
   }
  ],
  "recent": [
-  {
-   "coin": "ETH",
-   "dir": "S",
-   "R": 0.719,
-   "why": "TIMEOUT",
-   "closed": "2026-10-21 12:00:00+00:00"
-  },
   {
    "coin": "XRP",
    "dir": "S",
@@ -180,6 +173,13 @@
    "R": -1.053,
    "why": "STOP",
    "closed": "2026-12-20 00:00:00+00:00"
+  },
+  {
+   "coin": "DOGE",
+   "dir": "L",
+   "R": -1.053,
+   "why": "STOP",
+   "closed": "2026-12-20 12:00:00+00:00"
   }
  ]
 }
