@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-20 06:00:00+00:00",
+ "updated": "2026-12-20 12:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 845.5313,
+ "equity": 855.3309,
  "realized": 833.2187,
- "pnl": -154.4687,
- "pnl_pct": -15.447,
+ "pnl": -144.6691,
+ "pnl_pct": -14.467,
  "gate_bull": false,
  "series": [
   [
@@ -2624,6 +2624,10 @@
   [
    "2026-12-20 06:00:00+00:00",
    845.5313
+  ],
+  [
+   "2026-12-20 12:00:00+00:00",
+   855.3309
   ]
  ],
  "arming": {
@@ -2631,12 +2635,12 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    6.68,
-    10.722,
-    14.162,
-    17.7,
-    20.782,
-    29.961
+    6.484,
+    10.411,
+    13.824,
+    17.339,
+    20.429,
+    29.661
    ]
   },
   "e1": {
@@ -2651,55 +2655,25 @@
   },
   "e2": {
    "slots": 10,
-   "used": 1,
-   "last_scan": "2026-12-20 00:00:00+00:00",
+   "used": 3,
+   "last_scan": "2026-12-20 12:00:00+00:00",
    "watchlist": [
     {
-     "coin": "TRUMP",
-     "bulls": 3,
-     "gap": 0.19,
-     "veto": false
-    },
-    {
-     "coin": "JUP",
-     "bulls": 3,
-     "gap": 0.22,
-     "veto": false
-    },
-    {
-     "coin": "CRV",
-     "bulls": 3,
-     "gap": 0.29,
-     "veto": false
-    },
-    {
      "coin": "DOGE",
-     "bulls": 3,
-     "gap": 1.77,
+     "bulls": 4,
+     "gap": 0.53,
      "veto": false
     },
     {
      "coin": "SUI",
      "bulls": 4,
-     "gap": 0.95,
-     "veto": false
-    },
-    {
-     "coin": "PYTH",
-     "bulls": 4,
-     "gap": 1.35,
+     "gap": 0.7,
      "veto": false
     },
     {
      "coin": "ADA",
      "bulls": 4,
-     "gap": 1.39,
-     "veto": false
-    },
-    {
-     "coin": "LINK",
-     "bulls": 4,
-     "gap": 1.76,
+     "gap": 1.37,
      "veto": false
     }
    ]
@@ -2716,7 +2690,7 @@
  },
  "e2": {
   "closed": 207,
-  "open": 1,
+  "open": 3,
   "win_pct": 16.9,
   "avg_R": -0.099,
   "tot_R": -20.5,
@@ -2730,9 +2704,29 @@
    "side": "S",
    "entry": 0.016186,
    "stop": 0.01667158,
-   "cur": 0.014742,
-   "unreal_R": 2.96,
+   "cur": 0.013582,
+   "unreal_R": 5.34,
    "since": "2026-12-15 16:00"
+  },
+  {
+   "engine": 2,
+   "coin": "JUP",
+   "side": "S",
+   "entry": 0.19793,
+   "stop": 0.2038679,
+   "cur": 0.19793,
+   "unreal_R": -0.02,
+   "since": "2026-12-20 12:00"
+  },
+  {
+   "engine": 2,
+   "coin": "TRUMP",
+   "side": "S",
+   "entry": 0.75252,
+   "stop": 0.7750956,
+   "cur": 0.75252,
+   "unreal_R": -0.02,
+   "since": "2026-12-20 12:00"
   }
  ],
  "closed": [
@@ -3279,20 +3273,6 @@
  ],
  "trade_log": [
   {
-   "ts": "2026-11-20 03:00:00+00:00",
-   "engine": 2,
-   "coin": "JUP",
-   "action": "open",
-   "note": "SHORT @0.2499 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-11-22 03:00:00+00:00",
-   "engine": 2,
-   "coin": "PAXG",
-   "action": "close",
-   "note": "TIMEOUT +3.60R"
-  },
-  {
    "ts": "2026-11-22 18:00:00+00:00",
    "engine": 2,
    "coin": "SPX",
@@ -3697,6 +3677,20 @@
    "coin": "ZK",
    "action": "close",
    "note": "STOP -1.14R"
+  },
+  {
+   "ts": "2026-12-20 12:00:00+00:00",
+   "engine": 2,
+   "coin": "JUP",
+   "action": "open",
+   "note": "SHORT @0.1979 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-20 12:00:00+00:00",
+   "engine": 2,
+   "coin": "TRUMP",
+   "action": "open",
+   "note": "SHORT @0.7525 stop +3% (12h clock)"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "t0": "2026-08-19 11:00:00+00:00",
- "ts": "2026-12-20 06:00:00+00:00",
+ "ts": "2026-12-20 12:00:00+00:00",
  "equity": 833.2187183219633,
  "events": [
   {
@@ -3455,8 +3455,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-15 16:00:00+00:00",
    "open": true,
-   "cur": 0.014742,
-   "ts_check": "2026-12-20 06:00:00+00:00"
+   "cur": 0.013582,
+   "ts_check": "2026-12-20 12:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3503,6 +3503,28 @@
    "exit": 0.7760808465,
    "R": -1.111,
    "why": "STOP"
+  },
+  {
+   "engine": 2,
+   "coin": "JUP",
+   "side": "S",
+   "entry": 0.19793,
+   "stop": 0.2038679,
+   "stop_frac": 0.03,
+   "opened": "2026-12-20 12:00:00+00:00",
+   "open": true,
+   "cur": 0.19793
+  },
+  {
+   "engine": 2,
+   "coin": "TRUMP",
+   "side": "S",
+   "entry": 0.75252,
+   "stop": 0.7750956,
+   "stop_frac": 0.03,
+   "opened": "2026-12-20 12:00:00+00:00",
+   "open": true,
+   "cur": 0.75252
   }
  ],
  "closed": [
@@ -6996,8 +7018,8 @@
    "why": "STOP"
   }
  ],
- "alt_scan": "2026-12-20 00:00:00+00:00",
- "alt_scan_bar": "2026-12-20 00:00:00+00:00",
+ "alt_scan": "2026-12-20 12:00:00+00:00",
+ "alt_scan_bar": "2026-12-20 12:00:00+00:00",
  "hist": [
   [
    "2026-08-19 11:00:00+00:00",
@@ -9614,23 +9636,13 @@
   [
    "2026-12-20 06:00:00+00:00",
    845.5313
+  ],
+  [
+   "2026-12-20 12:00:00+00:00",
+   855.3309
   ]
  ],
  "trade_log": [
-  {
-   "ts": "2026-09-24 14:00:00+00:00",
-   "engine": 2,
-   "coin": "CRV",
-   "action": "open",
-   "note": "SHORT @0.3306 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-09-24 14:00:00+00:00",
-   "engine": 2,
-   "coin": "TRUMP",
-   "action": "open",
-   "note": "SHORT @1.9736 stop +3% (12h clock)"
-  },
   {
    "ts": "2026-09-24 14:00:00+00:00",
    "engine": 2,
@@ -11716,55 +11728,39 @@
    "coin": "ZK",
    "action": "close",
    "note": "STOP -1.14R"
+  },
+  {
+   "ts": "2026-12-20 12:00:00+00:00",
+   "engine": 2,
+   "coin": "JUP",
+   "action": "open",
+   "note": "SHORT @0.1979 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-20 12:00:00+00:00",
+   "engine": 2,
+   "coin": "TRUMP",
+   "action": "open",
+   "note": "SHORT @0.7525 stop +3% (12h clock)"
   }
  ],
  "watch": [
   {
-   "coin": "TRUMP",
-   "bulls": 3,
-   "gap": 0.19,
-   "veto": false
-  },
-  {
-   "coin": "JUP",
-   "bulls": 3,
-   "gap": 0.22,
-   "veto": false
-  },
-  {
-   "coin": "CRV",
-   "bulls": 3,
-   "gap": 0.29,
-   "veto": false
-  },
-  {
    "coin": "DOGE",
-   "bulls": 3,
-   "gap": 1.77,
+   "bulls": 4,
+   "gap": 0.53,
    "veto": false
   },
   {
    "coin": "SUI",
    "bulls": 4,
-   "gap": 0.95,
-   "veto": false
-  },
-  {
-   "coin": "PYTH",
-   "bulls": 4,
-   "gap": 1.35,
+   "gap": 0.7,
    "veto": false
   },
   {
    "coin": "ADA",
    "bulls": 4,
-   "gap": 1.39,
-   "veto": false
-  },
-  {
-   "coin": "LINK",
-   "bulls": 4,
-   "gap": 1.76,
+   "gap": 1.37,
    "veto": false
   }
  ]
