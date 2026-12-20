@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-19 22:00:00+00:00",
+ "updated": "2026-12-20 00:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 844.0127,
+ "equity": 843.4207,
  "realized": 833.2187,
- "pnl": -155.9873,
- "pnl_pct": -15.599,
+ "pnl": -156.5793,
+ "pnl_pct": -15.658,
  "gate_bull": false,
  "series": [
   [
@@ -2616,6 +2616,10 @@
   [
    "2026-12-19 22:00:00+00:00",
    844.0127
+  ],
+  [
+   "2026-12-20 00:00:00+00:00",
+   843.4207
   ]
  ],
  "arming": {
@@ -2623,12 +2627,12 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    7.174,
-    11.317,
-    14.802,
-    18.327,
-    21.367,
-    30.44
+    6.979,
+    11.119,
+    14.59,
+    18.132,
+    21.19,
+    30.298
    ]
   },
   "e1": {
@@ -2644,54 +2648,54 @@
   "e2": {
    "slots": 10,
    "used": 1,
-   "last_scan": "2026-12-19 14:00:00+00:00",
+   "last_scan": "2026-12-20 00:00:00+00:00",
    "watchlist": [
     {
-     "coin": "HBAR",
+     "coin": "TRUMP",
      "bulls": 3,
-     "gap": 0.1,
+     "gap": 0.19,
+     "veto": false
+    },
+    {
+     "coin": "JUP",
+     "bulls": 3,
+     "gap": 0.22,
+     "veto": false
+    },
+    {
+     "coin": "CRV",
+     "bulls": 3,
+     "gap": 0.29,
      "veto": false
     },
     {
      "coin": "DOGE",
      "bulls": 3,
-     "gap": 0.28,
-     "veto": false
-    },
-    {
-     "coin": "TRUMP",
-     "bulls": 3,
-     "gap": 0.49,
-     "veto": false
-    },
-    {
-     "coin": "WIF",
-     "bulls": 3,
-     "gap": 0.94,
-     "veto": false
-    },
-    {
-     "coin": "EIGEN",
-     "bulls": 3,
-     "gap": 1.96,
+     "gap": 1.77,
      "veto": false
     },
     {
      "coin": "SUI",
-     "bulls": 3,
-     "gap": 1.97,
+     "bulls": 4,
+     "gap": 0.95,
      "veto": false
     },
     {
-     "coin": "XMR",
+     "coin": "PYTH",
      "bulls": 4,
-     "gap": 0.1,
+     "gap": 1.35,
      "veto": false
     },
     {
-     "coin": "CASHCAT",
+     "coin": "ADA",
      "bulls": 4,
-     "gap": 0.4,
+     "gap": 1.39,
+     "veto": false
+    },
+    {
+     "coin": "LINK",
+     "bulls": 4,
+     "gap": 1.76,
      "veto": false
     }
    ]
@@ -2722,8 +2726,8 @@
    "side": "S",
    "entry": 0.016186,
    "stop": 0.01667158,
-   "cur": 0.014919,
-   "unreal_R": 2.59,
+   "cur": 0.014988,
+   "unreal_R": 2.45,
    "since": "2026-12-15 16:00"
   }
  ],

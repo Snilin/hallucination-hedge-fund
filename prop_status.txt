@@ -1,5 +1,5 @@
 MAJORS CHALLENGE - forward paper trade
-started 2026-08-21 08:00:00+00:00  |  latest bar 2026-12-19 16:00:00+00:00  |  trades closed 33
+started 2026-08-21 08:00:00+00:00  |  latest bar 2026-12-19 20:00:00+00:00  |  trades closed 33
 
 account                 risk   equity   phase  status  W/L
 --------------------------------------------------------------
@@ -9,10 +9,10 @@ Breakout-50bp          0.50%   -6.14%       -   BLOWN  0/12
 Breakout-75bp          0.75%   -6.15%       -   BLOWN  0/8
 
 open positions (4/6):
-  L LINK  @ 7.7597  stop 7.5269  tp 8.9237  bar 6/84
-  L ETH   @ 1557.8000  stop 1511.0660  tp 1791.4700  bar 4/84
-  L ADA   @ 0.1348  stop 0.1308  tp 0.1550  bar 4/84
-  L DOGE  @ 0.0503  stop 0.0488  tp 0.0579  bar 1/84
+  L LINK  @ 7.7597  stop 7.5269  tp 8.9237  bar 7/84
+  L ETH   @ 1557.8000  stop 1511.0660  tp 1791.4700  bar 5/84
+  L ADA   @ 0.1348  stop 0.1308  tp 0.1550  bar 5/84
+  L DOGE  @ 0.0503  stop 0.0488  tp 0.0579  bar 2/84
 
 last closed:
   L BNB   -1.05R  STOP
