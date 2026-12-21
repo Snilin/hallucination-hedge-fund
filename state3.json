@@ -1,6 +1,6 @@
 {
  "t0": "2026-08-19 11:00:00+00:00",
- "ts": "2026-12-21 07:00:00+00:00",
+ "ts": "2026-12-21 17:00:00+00:00",
  "equity": 833.2187183219633,
  "events": [
   {
@@ -3455,8 +3455,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-15 16:00:00+00:00",
    "open": true,
-   "cur": 0.013501,
-   "ts_check": "2026-12-21 07:00:00+00:00"
+   "cur": 0.013433,
+   "ts_check": "2026-12-21 17:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3513,8 +3513,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-20 12:00:00+00:00",
    "open": true,
-   "cur": 0.1934,
-   "ts_check": "2026-12-21 07:00:00+00:00"
+   "cur": 0.18707,
+   "ts_check": "2026-12-21 17:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3525,8 +3525,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-20 12:00:00+00:00",
    "open": true,
-   "cur": 0.73739,
-   "ts_check": "2026-12-21 07:00:00+00:00"
+   "cur": 0.73817,
+   "ts_check": "2026-12-21 17:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3537,8 +3537,52 @@
    "stop_frac": 0.03,
    "opened": "2026-12-21 01:00:00+00:00",
    "open": true,
-   "cur": 0.046719,
-   "ts_check": "2026-12-21 07:00:00+00:00"
+   "cur": 0.045065,
+   "ts_check": "2026-12-21 17:00:00+00:00"
+  },
+  {
+   "engine": 2,
+   "coin": "AVAX",
+   "side": "S",
+   "entry": 5.7981,
+   "stop": 5.972043,
+   "stop_frac": 0.03,
+   "opened": "2026-12-21 17:00:00+00:00",
+   "open": true,
+   "cur": 5.7981
+  },
+  {
+   "engine": 2,
+   "coin": "SUI",
+   "side": "S",
+   "entry": 0.57099,
+   "stop": 0.5881197,
+   "stop_frac": 0.03,
+   "opened": "2026-12-21 17:00:00+00:00",
+   "open": true,
+   "cur": 0.57099
+  },
+  {
+   "engine": 2,
+   "coin": "RESOLV",
+   "side": "S",
+   "entry": 0.009487,
+   "stop": 0.009771610000000002,
+   "stop_frac": 0.03,
+   "opened": "2026-12-21 17:00:00+00:00",
+   "open": true,
+   "cur": 0.009487
+  },
+  {
+   "engine": 2,
+   "coin": "CASHCAT",
+   "side": "S",
+   "entry": 0.0473,
+   "stop": 0.048719000000000005,
+   "stop_frac": 0.03,
+   "opened": "2026-12-21 17:00:00+00:00",
+   "open": true,
+   "cur": 0.0473
   }
  ],
  "closed": [
@@ -7032,8 +7076,8 @@
    "why": "STOP"
   }
  ],
- "alt_scan": "2026-12-21 01:00:00+00:00",
- "alt_scan_bar": "2026-12-21 00:00:00+00:00",
+ "alt_scan": "2026-12-21 17:00:00+00:00",
+ "alt_scan_bar": "2026-12-21 12:00:00+00:00",
  "hist": [
   [
    "2026-08-19 11:00:00+00:00",
@@ -9670,37 +9714,13 @@
   [
    "2026-12-21 07:00:00+00:00",
    863.5154
+  ],
+  [
+   "2026-12-21 17:00:00+00:00",
+   872.9505
   ]
  ],
  "trade_log": [
-  {
-   "ts": "2026-09-24 14:00:00+00:00",
-   "engine": 2,
-   "coin": "CHIP",
-   "action": "open",
-   "note": "SHORT @0.0416 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-09-24 19:00:00+00:00",
-   "engine": 1,
-   "coin": "BTC",
-   "action": "open",
-   "note": "LONG @84445.00 stop 2.00%"
-  },
-  {
-   "ts": "2026-09-24 19:00:00+00:00",
-   "engine": 2,
-   "coin": "WLFI",
-   "action": "close",
-   "note": "STOP -1.09R"
-  },
-  {
-   "ts": "2026-09-24 19:00:00+00:00",
-   "engine": 2,
-   "coin": "ASTER",
-   "action": "close",
-   "note": "STOP -1.09R"
-  },
   {
    "ts": "2026-09-24 19:00:00+00:00",
    "engine": 2,
@@ -11772,31 +11792,65 @@
    "coin": "HBAR",
    "action": "open",
    "note": "SHORT @0.0473 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-21 17:00:00+00:00",
+   "engine": 2,
+   "coin": "AVAX",
+   "action": "open",
+   "note": "SHORT @5.7981 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-21 17:00:00+00:00",
+   "engine": 2,
+   "coin": "SUI",
+   "action": "open",
+   "note": "SHORT @0.5710 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-21 17:00:00+00:00",
+   "engine": 2,
+   "coin": "RESOLV",
+   "action": "open",
+   "note": "SHORT @0.0095 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-21 17:00:00+00:00",
+   "engine": 2,
+   "coin": "CASHCAT",
+   "action": "open",
+   "note": "SHORT @0.0473 stop +3% (12h clock)"
   }
  ],
  "watch": [
   {
-   "coin": "SUI",
-   "bulls": 4,
-   "gap": 0.04,
-   "veto": false
-  },
-  {
    "coin": "DOGE",
-   "bulls": 4,
-   "gap": 0.16,
+   "bulls": 3,
+   "gap": 0.13,
    "veto": false
   },
   {
-   "coin": "RESOLV",
+   "coin": "ADA",
    "bulls": 4,
-   "gap": 0.85,
+   "gap": 0.01,
    "veto": false
   },
   {
-   "coin": "MON",
+   "coin": "TRX",
    "bulls": 4,
-   "gap": 1.3,
+   "gap": 0.05,
+   "veto": false
+  },
+  {
+   "coin": "FARTCOIN",
+   "bulls": 4,
+   "gap": 1.24,
+   "veto": false
+  },
+  {
+   "coin": "EIGEN",
+   "bulls": 4,
+   "gap": 1.4,
    "veto": false
   }
  ]
