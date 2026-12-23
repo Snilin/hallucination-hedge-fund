@@ -1,14 +1,14 @@
 {
  "started": "2026-08-21 08:00:00+00:00",
- "last_bar": "2026-12-22 16:00:00+00:00",
- "closed_total": 38,
+ "last_bar": "2026-12-22 20:00:00+00:00",
+ "closed_total": 40,
  "accounts": [
   {
    "name": "BrightFunded-50bp",
    "firm": "BrightFunded",
    "risk": 0.005,
-   "equity": 1.02046,
-   "pnl_pct": 2.05,
+   "equity": 1.00973,
+   "pnl_pct": 0.97,
    "phase": 0,
    "phases": 2,
    "target": [
@@ -18,14 +18,14 @@
    "max_dd": 0.1,
    "status": "active",
    "wins": 10,
-   "losses": 28
+   "losses": 30
   },
   {
    "name": "BrightFunded-75bp",
    "firm": "BrightFunded",
    "risk": 0.0075,
-   "equity": 1.0292,
-   "pnl_pct": 2.92,
+   "equity": 1.013,
+   "pnl_pct": 1.3,
    "phase": 1,
    "phases": 2,
    "target": [
@@ -35,7 +35,7 @@
    "max_dd": 0.1,
    "status": "active",
    "wins": 10,
-   "losses": 28
+   "losses": 30
   },
   {
    "name": "Breakout-50bp",
@@ -72,37 +72,23 @@
  ],
  "positions": [
   {
-   "coin": "DOGE",
-   "dir": "S",
-   "entry": 0.047777,
-   "stop": 0.04921031,
-   "tp": 0.04061045,
-   "bars": 7
+   "coin": "ETH",
+   "dir": "L",
+   "entry": 1546.2,
+   "stop": 1499.814,
+   "tp": 1778.1299999999999,
+   "bars": 0
   },
   {
-   "coin": "ETH",
-   "dir": "S",
-   "entry": 1466.9,
-   "stop": 1510.9070000000002,
-   "tp": 1246.865,
-   "bars": 2
+   "coin": "DOGE",
+   "dir": "L",
+   "entry": 0.051234,
+   "stop": 0.04969698,
+   "tp": 0.058919099999999995,
+   "bars": 0
   }
  ],
  "recent": [
-  {
-   "coin": "BNB",
-   "dir": "L",
-   "R": -1.053,
-   "why": "STOP",
-   "closed": "2026-10-30 00:00:00+00:00"
-  },
-  {
-   "coin": "ETH",
-   "dir": "L",
-   "R": -1.053,
-   "why": "STOP",
-   "closed": "2026-11-05 12:00:00+00:00"
-  },
   {
    "coin": "BTC",
    "dir": "S",
@@ -172,6 +158,20 @@
    "R": -1.053,
    "why": "STOP",
    "closed": "2026-12-22 08:00:00+00:00"
+  },
+  {
+   "coin": "DOGE",
+   "dir": "S",
+   "R": -1.054,
+   "why": "STOP",
+   "closed": "2026-12-22 20:00:00+00:00"
+  },
+  {
+   "coin": "ETH",
+   "dir": "S",
+   "R": -1.054,
+   "why": "STOP",
+   "closed": "2026-12-22 20:00:00+00:00"
   }
  ]
 }

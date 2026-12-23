@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-22 21:00:00+00:00",
+ "updated": "2026-12-23 02:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 873.9048,
- "realized": 828.6748,
- "pnl": -126.0952,
- "pnl_pct": -12.61,
+ "equity": 850.0094,
+ "realized": 810.6062,
+ "pnl": -149.9906,
+ "pnl_pct": -14.999,
  "gate_bull": false,
  "series": [
   [
@@ -2664,6 +2664,10 @@
   [
    "2026-12-22 21:00:00+00:00",
    873.9048
+  ],
+  [
+   "2026-12-23 02:00:00+00:00",
+   850.0094
   ]
  ],
  "arming": {
@@ -2671,29 +2675,78 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    6.814,
-    9.814,
-    13.087,
-    16.108,
-    18.964,
-    28.247
+    5.751,
+    9.031,
+    12.251,
+    15.422,
+    18.369,
+    27.756
    ]
   },
   "e1": {
    "BTC": {
-    "fast": 2,
-    "hot": false
+    "fast": 6,
+    "hot": true
    },
    "ETH": {
-    "fast": 0,
-    "hot": false
+    "fast": 6,
+    "hot": true
    }
   },
   "e2": {
    "slots": 10,
-   "used": 9,
-   "last_scan": "2026-12-22 15:00:00+00:00",
-   "watchlist": []
+   "used": 5,
+   "last_scan": "2026-12-23 02:00:00+00:00",
+   "watchlist": [
+    {
+     "coin": "FARTCOIN",
+     "bulls": 3,
+     "gap": 0.02,
+     "veto": false
+    },
+    {
+     "coin": "APE",
+     "bulls": 3,
+     "gap": 0.05,
+     "veto": false
+    },
+    {
+     "coin": "ARB",
+     "bulls": 3,
+     "gap": 0.33,
+     "veto": false
+    },
+    {
+     "coin": "kBONK",
+     "bulls": 3,
+     "gap": 0.43,
+     "veto": false
+    },
+    {
+     "coin": "GRASS",
+     "bulls": 3,
+     "gap": 0.55,
+     "veto": false
+    },
+    {
+     "coin": "ZEC",
+     "bulls": 3,
+     "gap": 1.06,
+     "veto": false
+    },
+    {
+     "coin": "MEME",
+     "bulls": 4,
+     "gap": 0.55,
+     "veto": false
+    },
+    {
+     "coin": "DOGE",
+     "bulls": 4,
+     "gap": 0.62,
+     "veto": false
+    }
+   ]
   }
  },
  "e1": {
@@ -2706,11 +2759,11 @@
   "worst": -1.09
  },
  "e2": {
-  "closed": 208,
-  "open": 9,
-  "win_pct": 16.8,
-  "avg_R": -0.104,
-  "tot_R": -21.6,
+  "closed": 212,
+  "open": 5,
+  "win_pct": 16.5,
+  "avg_R": -0.123,
+  "tot_R": -25.99,
   "best": 10.12,
   "worst": -2.36
  },
@@ -2721,19 +2774,9 @@
    "side": "S",
    "entry": 0.016186,
    "stop": 0.01667158,
-   "cur": 0.014449,
-   "unreal_R": 3.56,
+   "cur": 0.014347,
+   "unreal_R": 3.77,
    "since": "2026-12-15 16:00"
-  },
-  {
-   "engine": 2,
-   "coin": "JUP",
-   "side": "S",
-   "entry": 0.19793,
-   "stop": 0.2038679,
-   "cur": 0.19501,
-   "unreal_R": 0.47,
-   "since": "2026-12-20 12:00"
   },
   {
    "engine": 2,
@@ -2741,8 +2784,8 @@
    "side": "S",
    "entry": 0.75252,
    "stop": 0.7750956,
-   "cur": 0.74022,
-   "unreal_R": 0.53,
+   "cur": 0.75032,
+   "unreal_R": 0.08,
    "since": "2026-12-20 12:00"
   },
   {
@@ -2751,29 +2794,9 @@
    "side": "S",
    "entry": 0.047262,
    "stop": 0.04867986,
-   "cur": 0.045815,
-   "unreal_R": 1.0,
+   "cur": 0.045735,
+   "unreal_R": 1.06,
    "since": "2026-12-21 01:00"
-  },
-  {
-   "engine": 2,
-   "coin": "AVAX",
-   "side": "S",
-   "entry": 5.7981,
-   "stop": 5.972043,
-   "cur": 5.7485,
-   "unreal_R": 0.27,
-   "since": "2026-12-21 17:00"
-  },
-  {
-   "engine": 2,
-   "coin": "SUI",
-   "side": "S",
-   "entry": 0.57099,
-   "stop": 0.5881197,
-   "cur": 0.5678,
-   "unreal_R": 0.17,
-   "since": "2026-12-21 17:00"
   },
   {
    "engine": 2,
@@ -2781,18 +2804,8 @@
    "side": "S",
    "entry": 0.009487,
    "stop": 0.009771610000000002,
-   "cur": 0.008039,
-   "unreal_R": 5.07,
-   "since": "2026-12-21 17:00"
-  },
-  {
-   "engine": 2,
-   "coin": "CASHCAT",
-   "side": "S",
-   "entry": 0.0473,
-   "stop": 0.048719000000000005,
-   "cur": 0.046871,
-   "unreal_R": 0.28,
+   "cur": 0.00789,
+   "unreal_R": 5.59,
    "since": "2026-12-21 17:00"
   },
   {
@@ -2801,48 +2814,12 @@
    "side": "S",
    "entry": 0.27747,
    "stop": 0.2857941,
-   "cur": 0.28092,
-   "unreal_R": -0.43,
+   "cur": 0.28379,
+   "unreal_R": -0.78,
    "since": "2026-12-22 00:00"
   }
  ],
  "closed": [
-  {
-   "engine": 2,
-   "coin": "LIT",
-   "side": "S",
-   "R": -1.084,
-   "why": "STOP",
-   "opened": "2026-11-02 20:00",
-   "closed": "2026-11-03 18:00"
-  },
-  {
-   "engine": 2,
-   "coin": "UNI",
-   "side": "S",
-   "R": -1.087,
-   "why": "STOP",
-   "opened": "2026-11-03 02:00",
-   "closed": "2026-11-03 18:00"
-  },
-  {
-   "engine": 2,
-   "coin": "ZRO",
-   "side": "S",
-   "R": -1.087,
-   "why": "STOP",
-   "opened": "2026-11-03 02:00",
-   "closed": "2026-11-03 18:00"
-  },
-  {
-   "engine": 2,
-   "coin": "ZEC",
-   "side": "S",
-   "R": -1.087,
-   "why": "STOP",
-   "opened": "2026-11-03 02:00",
-   "closed": "2026-11-03 18:00"
-  },
   {
    "engine": 2,
    "coin": "BNB",
@@ -3346,37 +3323,45 @@
    "why": "STOP",
    "opened": "2026-12-22 00:00",
    "closed": "2026-12-22 21:00"
+  },
+  {
+   "engine": 2,
+   "coin": "JUP",
+   "side": "S",
+   "R": -1.116,
+   "why": "STOP",
+   "opened": "2026-12-20 12:00",
+   "closed": "2026-12-23 02:00"
+  },
+  {
+   "engine": 2,
+   "coin": "AVAX",
+   "side": "S",
+   "R": -1.105,
+   "why": "STOP",
+   "opened": "2026-12-21 17:00",
+   "closed": "2026-12-23 02:00"
+  },
+  {
+   "engine": 2,
+   "coin": "SUI",
+   "side": "S",
+   "R": -1.096,
+   "why": "STOP",
+   "opened": "2026-12-21 17:00",
+   "closed": "2026-12-23 02:00"
+  },
+  {
+   "engine": 2,
+   "coin": "CASHCAT",
+   "side": "S",
+   "R": -1.079,
+   "why": "STOP",
+   "opened": "2026-12-21 17:00",
+   "closed": "2026-12-23 02:00"
   }
  ],
  "trade_log": [
-  {
-   "ts": "2026-11-29 00:00:00+00:00",
-   "engine": 2,
-   "coin": "LTC",
-   "action": "open",
-   "note": "SHORT @43.7800 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-11-29 17:00:00+00:00",
-   "engine": 2,
-   "coin": "FET",
-   "action": "open",
-   "note": "SHORT @0.1195 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-11-29 17:00:00+00:00",
-   "engine": 2,
-   "coin": "WIF",
-   "action": "open",
-   "note": "SHORT @0.1319 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-11-29 17:00:00+00:00",
-   "engine": 2,
-   "coin": "SKY",
-   "action": "open",
-   "note": "SHORT @0.0454 stop +3% (12h clock)"
-  },
   {
    "ts": "2026-11-29 23:00:00+00:00",
    "engine": 2,
@@ -3768,6 +3753,34 @@
    "coin": "DOGE",
    "action": "close",
    "note": "STOP -1.09R"
+  },
+  {
+   "ts": "2026-12-23 02:00:00+00:00",
+   "engine": 2,
+   "coin": "JUP",
+   "action": "close",
+   "note": "STOP -1.12R"
+  },
+  {
+   "ts": "2026-12-23 02:00:00+00:00",
+   "engine": 2,
+   "coin": "AVAX",
+   "action": "close",
+   "note": "STOP -1.11R"
+  },
+  {
+   "ts": "2026-12-23 02:00:00+00:00",
+   "engine": 2,
+   "coin": "SUI",
+   "action": "close",
+   "note": "STOP -1.10R"
+  },
+  {
+   "ts": "2026-12-23 02:00:00+00:00",
+   "engine": 2,
+   "coin": "CASHCAT",
+   "action": "close",
+   "note": "STOP -1.08R"
   }
  ]
 }
