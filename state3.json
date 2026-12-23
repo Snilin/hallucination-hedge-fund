@@ -1,7 +1,7 @@
 {
  "t0": "2026-08-19 11:00:00+00:00",
- "ts": "2026-12-23 08:00:00+00:00",
- "equity": 810.6061565623248,
+ "ts": "2026-12-23 16:00:00+00:00",
+ "equity": 805.0257050570366,
  "events": [
   {
    "engine": 2,
@@ -3455,8 +3455,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-15 16:00:00+00:00",
    "open": true,
-   "cur": 0.01399,
-   "ts_check": "2026-12-23 08:00:00+00:00"
+   "cur": 0.013866,
+   "ts_check": "2026-12-23 16:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3528,9 +3528,13 @@
    "stop": 0.7750956,
    "stop_frac": 0.03,
    "opened": "2026-12-20 12:00:00+00:00",
-   "open": true,
+   "open": false,
    "cur": 0.75585,
-   "ts_check": "2026-12-23 08:00:00+00:00"
+   "ts_check": "2026-12-23 08:00:00+00:00",
+   "closed": "2026-12-23 16:00:00+00:00",
+   "exit": 0.7754831477999999,
+   "R": -1.377,
+   "why": "STOP"
   },
   {
    "engine": 2,
@@ -3541,8 +3545,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-21 01:00:00+00:00",
    "open": true,
-   "cur": 0.045602,
-   "ts_check": "2026-12-23 08:00:00+00:00"
+   "cur": 0.044621,
+   "ts_check": "2026-12-23 16:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3585,8 +3589,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-21 17:00:00+00:00",
    "open": true,
-   "cur": 0.008034,
-   "ts_check": "2026-12-23 08:00:00+00:00"
+   "cur": 0.00813,
+   "ts_check": "2026-12-23 16:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3629,8 +3633,30 @@
    "stop_frac": 0.03,
    "opened": "2026-12-22 00:00:00+00:00",
    "open": true,
-   "cur": 0.28406,
-   "ts_check": "2026-12-23 08:00:00+00:00"
+   "cur": 0.28272,
+   "ts_check": "2026-12-23 16:00:00+00:00"
+  },
+  {
+   "engine": 2,
+   "coin": "AAVE",
+   "side": "S",
+   "entry": 90.728,
+   "stop": 93.44984,
+   "stop_frac": 0.03,
+   "opened": "2026-12-23 16:00:00+00:00",
+   "open": true,
+   "cur": 90.728
+  },
+  {
+   "engine": 2,
+   "coin": "LIT",
+   "side": "S",
+   "entry": 2.2113,
+   "stop": 2.277639,
+   "stop_frac": 0.03,
+   "opened": "2026-12-23 16:00:00+00:00",
+   "open": true,
+   "cur": 2.2113
   }
  ],
  "closed": [
@@ -7202,10 +7228,26 @@
    "exit": 0.0487433595,
    "R": -1.079,
    "why": "STOP"
+  },
+  {
+   "engine": 2,
+   "coin": "TRUMP",
+   "side": "S",
+   "entry": 0.75252,
+   "stop": 0.7750956,
+   "stop_frac": 0.03,
+   "opened": "2026-12-20 12:00:00+00:00",
+   "open": false,
+   "cur": 0.75585,
+   "ts_check": "2026-12-23 08:00:00+00:00",
+   "closed": "2026-12-23 16:00:00+00:00",
+   "exit": 0.7754831477999999,
+   "R": -1.377,
+   "why": "STOP"
   }
  ],
- "alt_scan": "2026-12-23 02:00:00+00:00",
- "alt_scan_bar": "2026-12-23 00:00:00+00:00",
+ "alt_scan": "2026-12-23 16:00:00+00:00",
+ "alt_scan_bar": "2026-12-23 12:00:00+00:00",
  "hist": [
   [
    "2026-08-19 11:00:00+00:00",
@@ -9870,30 +9912,13 @@
   [
    "2026-12-23 08:00:00+00:00",
    850.1945
+  ],
+  [
+   "2026-12-23 16:00:00+00:00",
+   847.9645
   ]
  ],
  "trade_log": [
-  {
-   "ts": "2026-09-26 01:00:00+00:00",
-   "engine": 2,
-   "coin": "TRX",
-   "action": "open",
-   "note": "SHORT @0.3379 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-09-27 01:00:00+00:00",
-   "engine": 1,
-   "coin": "BTC",
-   "action": "open",
-   "note": "LONG @84284.00 stop 2.00%"
-  },
-  {
-   "ts": "2026-09-28 00:00:00+00:00",
-   "engine": 2,
-   "coin": "CASHCAT",
-   "action": "open",
-   "note": "SHORT @0.1741 stop +3% (12h clock)"
-  },
   {
    "ts": "2026-09-28 06:00:00+00:00",
    "engine": 1,
@@ -11972,55 +11997,76 @@
    "coin": "CASHCAT",
    "action": "close",
    "note": "STOP -1.08R"
+  },
+  {
+   "ts": "2026-12-23 16:00:00+00:00",
+   "engine": 2,
+   "coin": "TRUMP",
+   "action": "close",
+   "note": "STOP -1.38R"
+  },
+  {
+   "ts": "2026-12-23 16:00:00+00:00",
+   "engine": 2,
+   "coin": "AAVE",
+   "action": "open",
+   "note": "SHORT @90.7280 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-23 16:00:00+00:00",
+   "engine": 2,
+   "coin": "LIT",
+   "action": "open",
+   "note": "SHORT @2.2113 stop +3% (12h clock)"
   }
  ],
  "watch": [
   {
-   "coin": "FARTCOIN",
-   "bulls": 3,
-   "gap": 0.02,
-   "veto": false
-  },
-  {
-   "coin": "APE",
-   "bulls": 3,
-   "gap": 0.05,
-   "veto": false
-  },
-  {
    "coin": "ARB",
    "bulls": 3,
-   "gap": 0.33,
+   "gap": 0.03,
    "veto": false
   },
   {
-   "coin": "kBONK",
+   "coin": "FARTCOIN",
    "bulls": 3,
-   "gap": 0.43,
+   "gap": 0.15,
    "veto": false
   },
   {
-   "coin": "GRASS",
+   "coin": "XMR",
    "bulls": 3,
-   "gap": 0.55,
+   "gap": 0.26,
+   "veto": false
+  },
+  {
+   "coin": "PONS",
+   "bulls": 3,
+   "gap": 0.38,
+   "veto": false
+  },
+  {
+   "coin": "MON",
+   "bulls": 3,
+   "gap": 1.1,
    "veto": false
   },
   {
    "coin": "ZEC",
    "bulls": 3,
-   "gap": 1.06,
+   "gap": 1.66,
    "veto": false
   },
   {
-   "coin": "MEME",
-   "bulls": 4,
-   "gap": 0.55,
-   "veto": false
+   "coin": "INIT",
+   "bulls": 3,
+   "gap": 4.23,
+   "veto": true
   },
   {
-   "coin": "DOGE",
+   "coin": "LINK",
    "bulls": 4,
-   "gap": 0.62,
+   "gap": 0.4,
    "veto": false
   }
  ]
