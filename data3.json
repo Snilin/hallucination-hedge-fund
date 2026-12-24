@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-24 10:00:00+00:00",
+ "updated": "2026-12-24 17:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 830.8246,
+ "equity": 827.2565,
  "realized": 791.9387,
- "pnl": -169.1754,
- "pnl_pct": -16.918,
+ "pnl": -172.7435,
+ "pnl_pct": -17.274,
  "gate_bull": false,
  "series": [
   [
@@ -2688,6 +2688,10 @@
   [
    "2026-12-24 10:00:00+00:00",
    830.8246
+  ],
+  [
+   "2026-12-24 17:00:00+00:00",
+   827.2565
   ]
  ],
  "arming": {
@@ -2695,12 +2699,12 @@
    "votes": 0,
    "need": 3,
    "gaps": [
-    3.191,
-    6.565,
-    9.559,
-    12.888,
-    15.976,
-    25.592
+    2.151,
+    5.659,
+    8.579,
+    12.007,
+    15.167,
+    24.866
    ]
   },
   "e1": {
@@ -2716,55 +2720,55 @@
   "e2": {
    "slots": 10,
    "used": 3,
-   "last_scan": "2026-12-24 02:00:00+00:00",
+   "last_scan": "2026-12-24 17:00:00+00:00",
    "watchlist": [
     {
-     "coin": "GRIFFAIN",
+     "coin": "JUP",
      "bulls": 3,
-     "gap": 0.18,
+     "gap": 0.13,
      "veto": false
     },
     {
-     "coin": "PONS",
+     "coin": "AVAX",
      "bulls": 3,
-     "gap": 0.72,
+     "gap": 0.19,
      "veto": false
     },
     {
-     "coin": "FARTCOIN",
+     "coin": "ADA",
      "bulls": 3,
-     "gap": 0.95,
-     "veto": false
-    },
-    {
-     "coin": "ZEC",
-     "bulls": 3,
-     "gap": 1.76,
-     "veto": false
-    },
-    {
-     "coin": "ARB",
-     "bulls": 4,
      "gap": 0.23,
      "veto": false
     },
     {
-     "coin": "LINK",
-     "bulls": 4,
-     "gap": 0.31,
+     "coin": "kBONK",
+     "bulls": 3,
+     "gap": 0.3,
      "veto": false
     },
     {
-     "coin": "MON",
-     "bulls": 4,
-     "gap": 0.44,
+     "coin": "BNB",
+     "bulls": 3,
+     "gap": 0.74,
      "veto": false
     },
     {
-     "coin": "DOGE",
+     "coin": "INJ",
      "bulls": 4,
-     "gap": 0.95,
+     "gap": 0.52,
      "veto": false
+    },
+    {
+     "coin": "FARTCOIN",
+     "bulls": 4,
+     "gap": 1.29,
+     "veto": false
+    },
+    {
+     "coin": "INIT",
+     "bulls": 4,
+     "gap": 2.97,
+     "veto": true
     }
    ]
   }
@@ -2794,8 +2798,8 @@
    "side": "S",
    "entry": 0.016186,
    "stop": 0.01667158,
-   "cur": 0.013724,
-   "unreal_R": 5.05,
+   "cur": 0.01385,
+   "unreal_R": 4.79,
    "since": "2026-12-15 16:00"
   },
   {
@@ -2804,8 +2808,8 @@
    "side": "S",
    "entry": 0.047262,
    "stop": 0.04867986,
-   "cur": 0.046701,
-   "unreal_R": 0.38,
+   "cur": 0.048084,
+   "unreal_R": -0.6,
    "since": "2026-12-21 01:00"
   },
   {
@@ -2814,8 +2818,8 @@
    "side": "S",
    "entry": 0.009487,
    "stop": 0.009771610000000002,
-   "cur": 0.008232,
-   "unreal_R": 4.39,
+   "cur": 0.008137,
+   "unreal_R": 4.72,
    "since": "2026-12-21 17:00"
   }
  ],
