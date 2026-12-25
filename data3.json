@@ -1,12 +1,12 @@
 {
  "name": "Test Lab \u2014 Hybrid Book",
- "updated": "2026-12-25 10:00:00+00:00",
+ "updated": "2026-12-25 17:00:00+00:00",
  "since": "2026-08-19 11:00:00+00:00",
  "start": 1000.0,
- "equity": 825.7487,
- "realized": 791.9387,
- "pnl": -174.2513,
- "pnl_pct": -17.425,
+ "equity": 836.4672,
+ "realized": 812.0658,
+ "pnl": -163.5328,
+ "pnl_pct": -16.353,
  "gate_bull": false,
  "series": [
   [
@@ -2704,19 +2704,23 @@
   [
    "2026-12-25 10:00:00+00:00",
    825.7487
+  ],
+  [
+   "2026-12-25 17:00:00+00:00",
+   836.4672
   ]
  ],
  "arming": {
   "gate": {
-   "votes": 0,
+   "votes": 1,
    "need": 3,
    "gaps": [
-    0.146,
-    3.702,
-    6.445,
-    9.985,
-    13.252,
-    23.081
+    -0.506,
+    2.986,
+    5.655,
+    9.198,
+    12.485,
+    22.337
    ]
   },
   "e1": {
@@ -2731,55 +2735,55 @@
   },
   "e2": {
    "slots": 10,
-   "used": 3,
-   "last_scan": "2026-12-25 02:00:00+00:00",
+   "used": 2,
+   "last_scan": "2026-12-25 17:00:00+00:00",
    "watchlist": [
     {
-     "coin": "BCH",
-     "bulls": 3,
-     "gap": 0.13,
-     "veto": false
-    },
-    {
-     "coin": "XLM",
-     "bulls": 3,
-     "gap": 0.15,
-     "veto": false
-    },
-    {
      "coin": "TRUMP",
-     "bulls": 3,
-     "gap": 0.19,
+     "bulls": 4,
+     "gap": 0.1,
      "veto": false
     },
     {
-     "coin": "JUP",
-     "bulls": 3,
-     "gap": 0.24,
+     "coin": "SUI",
+     "bulls": 4,
+     "gap": 0.23,
      "veto": false
     },
     {
      "coin": "CRV",
-     "bulls": 3,
-     "gap": 0.36,
+     "bulls": 4,
+     "gap": 0.26,
+     "veto": false
+    },
+    {
+     "coin": "JUP",
+     "bulls": 4,
+     "gap": 0.26,
+     "veto": false
+    },
+    {
+     "coin": "PENDLE",
+     "bulls": 4,
+     "gap": 0.32,
      "veto": false
     },
     {
      "coin": "AVAX",
      "bulls": 4,
-     "gap": 0.09,
+     "gap": 0.75,
      "veto": false
     },
     {
-     "coin": "XRP",
+     "coin": "BNB",
      "bulls": 4,
-     "gap": 0.09,
+     "gap": 1.03,
      "veto": false
     },
     {
-     "coin": "ADA",
+     "coin": "SUPER",
      "bulls": 4,
-     "gap": 0.11,
+     "gap": 1.6,
      "veto": false
     }
    ]
@@ -2795,33 +2799,23 @@
   "worst": -1.09
  },
  "e2": {
-  "closed": 216,
-  "open": 3,
-  "win_pct": 16.2,
-  "avg_R": -0.142,
-  "tot_R": -30.64,
+  "closed": 217,
+  "open": 2,
+  "win_pct": 16.6,
+  "avg_R": -0.118,
+  "tot_R": -25.55,
   "best": 10.12,
   "worst": -2.36
  },
  "open_positions": [
   {
    "engine": 2,
-   "coin": "STBL",
-   "side": "S",
-   "entry": 0.016186,
-   "stop": 0.01667158,
-   "cur": 0.014422,
-   "unreal_R": 3.61,
-   "since": "2026-12-15 16:00"
-  },
-  {
-   "engine": 2,
    "coin": "HBAR",
    "side": "S",
    "entry": 0.047262,
    "stop": 0.04867986,
-   "cur": 0.048239,
-   "unreal_R": -0.71,
+   "cur": 0.047173,
+   "unreal_R": 0.04,
    "since": "2026-12-21 01:00"
   },
   {
@@ -2830,21 +2824,12 @@
    "side": "S",
    "entry": 0.009487,
    "stop": 0.009771610000000002,
-   "cur": 0.007879,
-   "unreal_R": 5.63,
+   "cur": 0.007784,
+   "unreal_R": 5.97,
    "since": "2026-12-21 17:00"
   }
  ],
  "closed": [
-  {
-   "engine": 2,
-   "coin": "kBONK",
-   "side": "S",
-   "R": -1.088,
-   "why": "STOP",
-   "opened": "2026-11-06 00:00",
-   "closed": "2026-11-06 14:00"
-  },
   {
    "engine": 2,
    "coin": "HYPE",
@@ -3375,16 +3360,18 @@
    "why": "STOP",
    "opened": "2026-12-23 16:00",
    "closed": "2026-12-24 10:00"
+  },
+  {
+   "engine": 2,
+   "coin": "STBL",
+   "side": "S",
+   "R": 5.083,
+   "why": "TIMEOUT",
+   "opened": "2026-12-15 16:00",
+   "closed": "2026-12-25 17:00"
   }
  ],
  "trade_log": [
-  {
-   "ts": "2026-12-03 11:00:00+00:00",
-   "engine": 2,
-   "coin": "FET",
-   "action": "close",
-   "note": "STOP -1.08R"
-  },
   {
    "ts": "2026-12-03 11:00:00+00:00",
    "engine": 2,
@@ -3797,6 +3784,13 @@
    "coin": "AAVE",
    "action": "close",
    "note": "STOP -1.10R"
+  },
+  {
+   "ts": "2026-12-25 17:00:00+00:00",
+   "engine": 2,
+   "coin": "STBL",
+   "action": "close",
+   "note": "TIMEOUT +5.08R"
   }
  ]
 }
