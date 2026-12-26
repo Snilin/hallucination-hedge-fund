@@ -1,6 +1,6 @@
 {
  "t0": "2026-08-19 11:00:00+00:00",
- "ts": "2026-12-26 09:00:00+00:00",
+ "ts": "2026-12-26 16:00:00+00:00",
  "equity": 812.0657621313914,
  "events": [
   {
@@ -3549,8 +3549,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-21 01:00:00+00:00",
    "open": true,
-   "cur": 0.046522,
-   "ts_check": "2026-12-26 09:00:00+00:00"
+   "cur": 0.04689,
+   "ts_check": "2026-12-26 16:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3593,8 +3593,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-21 17:00:00+00:00",
    "open": true,
-   "cur": 0.007833,
-   "ts_check": "2026-12-26 09:00:00+00:00"
+   "cur": 0.007703,
+   "ts_check": "2026-12-26 16:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3674,6 +3674,50 @@
    "exit": 2.2787778195,
    "R": -1.091,
    "why": "STOP"
+  },
+  {
+   "engine": 2,
+   "coin": "AVAX",
+   "side": "S",
+   "entry": 5.7224,
+   "stop": 5.894072,
+   "stop_frac": 0.03,
+   "opened": "2026-12-26 16:00:00+00:00",
+   "open": true,
+   "cur": 5.7224
+  },
+  {
+   "engine": 2,
+   "coin": "SUI",
+   "side": "S",
+   "entry": 0.57176,
+   "stop": 0.5889128,
+   "stop_frac": 0.03,
+   "opened": "2026-12-26 16:00:00+00:00",
+   "open": true,
+   "cur": 0.57176
+  },
+  {
+   "engine": 2,
+   "coin": "ADA",
+   "side": "S",
+   "entry": 0.12697,
+   "stop": 0.1307791,
+   "stop_frac": 0.03,
+   "opened": "2026-12-26 16:00:00+00:00",
+   "open": true,
+   "cur": 0.12697
+  },
+  {
+   "engine": 2,
+   "coin": "PONS",
+   "side": "S",
+   "entry": 0.12639,
+   "stop": 0.1301817,
+   "stop_frac": 0.03,
+   "opened": "2026-12-26 16:00:00+00:00",
+   "open": true,
+   "cur": 0.12639
   }
  ],
  "closed": [
@@ -7326,8 +7370,8 @@
    "why": "TIMEOUT"
   }
  ],
- "alt_scan": "2026-12-26 02:00:00+00:00",
- "alt_scan_bar": "2026-12-26 00:00:00+00:00",
+ "alt_scan": "2026-12-26 16:00:00+00:00",
+ "alt_scan_bar": "2026-12-26 12:00:00+00:00",
  "hist": [
   [
    "2026-08-19 11:00:00+00:00",
@@ -10040,37 +10084,13 @@
   [
    "2026-12-26 09:00:00+00:00",
    837.6325
+  ],
+  [
+   "2026-12-26 16:00:00+00:00",
+   838.1355
   ]
  ],
  "trade_log": [
-  {
-   "ts": "2026-09-28 15:00:00+00:00",
-   "engine": 2,
-   "coin": "ASTER",
-   "action": "open",
-   "note": "SHORT @0.7013 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-09-28 15:00:00+00:00",
-   "engine": 2,
-   "coin": "LIT",
-   "action": "open",
-   "note": "SHORT @4.4177 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-09-28 21:00:00+00:00",
-   "engine": 2,
-   "coin": "CRV",
-   "action": "close",
-   "note": "STOP -1.09R"
-  },
-  {
-   "ts": "2026-09-29 08:00:00+00:00",
-   "engine": 1,
-   "coin": "ETH",
-   "action": "open",
-   "note": "LONG @2712.60 stop 2.00%"
-  },
   {
    "ts": "2026-09-29 15:00:00+00:00",
    "engine": 2,
@@ -12142,43 +12162,53 @@
    "coin": "STBL",
    "action": "close",
    "note": "TIMEOUT +5.08R"
+  },
+  {
+   "ts": "2026-12-26 16:00:00+00:00",
+   "engine": 2,
+   "coin": "AVAX",
+   "action": "open",
+   "note": "SHORT @5.7224 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-26 16:00:00+00:00",
+   "engine": 2,
+   "coin": "SUI",
+   "action": "open",
+   "note": "SHORT @0.5718 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-26 16:00:00+00:00",
+   "engine": 2,
+   "coin": "ADA",
+   "action": "open",
+   "note": "SHORT @0.1270 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2026-12-26 16:00:00+00:00",
+   "engine": 2,
+   "coin": "PONS",
+   "action": "open",
+   "note": "SHORT @0.1264 stop +3% (12h clock)"
   }
  ],
  "watch": [
   {
-   "coin": "TRUMP",
-   "bulls": 4,
-   "gap": 0.16,
-   "veto": false
-  },
-  {
-   "coin": "SUI",
-   "bulls": 4,
-   "gap": 0.31,
-   "veto": false
-  },
-  {
    "coin": "JUP",
-   "bulls": 4,
-   "gap": 0.39,
-   "veto": false
-  },
-  {
-   "coin": "AVAX",
-   "bulls": 4,
-   "gap": 0.62,
-   "veto": false
-  },
-  {
-   "coin": "PENDLE",
-   "bulls": 4,
-   "gap": 0.76,
+   "bulls": 3,
+   "gap": 0.24,
    "veto": false
   },
   {
    "coin": "CRV",
    "bulls": 4,
-   "gap": 0.87,
+   "gap": 1.3,
+   "veto": false
+  },
+  {
+   "coin": "CHIP",
+   "bulls": 4,
+   "gap": 1.35,
    "veto": false
   }
  ]
