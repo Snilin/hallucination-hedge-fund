@@ -1,14 +1,14 @@
 {
  "started": "2026-08-21 08:00:00+00:00",
- "last_bar": "2026-12-28 00:00:00+00:00",
- "closed_total": 44,
+ "last_bar": "2026-12-28 12:00:00+00:00",
+ "closed_total": 45,
  "accounts": [
   {
    "name": "BrightFunded-50bp",
    "firm": "BrightFunded",
    "risk": 0.005,
-   "equity": 0.98864,
-   "pnl_pct": -1.14,
+   "equity": 0.98343,
+   "pnl_pct": -1.66,
    "phase": 0,
    "phases": 2,
    "target": [
@@ -18,14 +18,14 @@
    "max_dd": 0.1,
    "status": "active",
    "wins": 10,
-   "losses": 34
+   "losses": 35
   },
   {
    "name": "BrightFunded-75bp",
    "firm": "BrightFunded",
    "risk": 0.0075,
-   "equity": 0.98138,
-   "pnl_pct": -1.86,
+   "equity": 0.97363,
+   "pnl_pct": -2.64,
    "phase": 1,
    "phases": 2,
    "target": [
@@ -33,9 +33,9 @@
     0.05
    ],
    "max_dd": 0.1,
-   "status": "active",
+   "status": "BLOWN",
    "wins": 10,
-   "losses": 34
+   "losses": 35
   },
   {
    "name": "Breakout-50bp",
@@ -72,20 +72,12 @@
  ],
  "positions": [
   {
-   "coin": "BTC",
-   "dir": "L",
-   "entry": 49364.0,
-   "stop": 47883.08,
-   "tp": 56768.6,
-   "bars": 21
-  },
-  {
    "coin": "ADA",
    "dir": "S",
    "entry": 0.12717,
    "stop": 0.13098510000000002,
    "tp": 0.1080945,
-   "bars": 9
+   "bars": 12
   },
   {
    "coin": "DOGE",
@@ -93,17 +85,10 @@
    "entry": 0.048627,
    "stop": 0.050085809999999995,
    "tp": 0.04133294999999999,
-   "bars": 3
+   "bars": 6
   }
  ],
  "recent": [
-  {
-   "coin": "DOGE",
-   "dir": "L",
-   "R": -1.053,
-   "why": "STOP",
-   "closed": "2026-12-03 04:00:00+00:00"
-  },
   {
    "coin": "ADA",
    "dir": "L",
@@ -180,6 +165,13 @@
    "R": -1.053,
    "why": "STOP",
    "closed": "2026-12-24 16:00:00+00:00"
+  },
+  {
+   "coin": "BTC",
+   "dir": "L",
+   "R": -1.053,
+   "why": "STOP",
+   "closed": "2026-12-28 12:00:00+00:00"
   }
  ]
 }
