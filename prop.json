@@ -1,14 +1,14 @@
 {
  "started": "2026-08-21 08:00:00+00:00",
- "last_bar": "2026-12-30 20:00:00+00:00",
- "closed_total": 45,
+ "last_bar": "2026-12-31 00:00:00+00:00",
+ "closed_total": 46,
  "accounts": [
   {
    "name": "BrightFunded-50bp",
    "firm": "BrightFunded",
    "risk": 0.005,
-   "equity": 0.98343,
-   "pnl_pct": -1.66,
+   "equity": 0.97825,
+   "pnl_pct": -2.17,
    "phase": 0,
    "phases": 2,
    "target": [
@@ -18,7 +18,7 @@
    "max_dd": 0.1,
    "status": "active",
    "wins": 10,
-   "losses": 35
+   "losses": 36
   },
   {
    "name": "BrightFunded-75bp",
@@ -72,20 +72,12 @@
  ],
  "positions": [
   {
-   "coin": "ADA",
-   "dir": "S",
-   "entry": 0.12717,
-   "stop": 0.13098510000000002,
-   "tp": 0.1080945,
-   "bars": 26
-  },
-  {
    "coin": "DOGE",
    "dir": "S",
    "entry": 0.048627,
    "stop": 0.050085809999999995,
    "tp": 0.04133294999999999,
-   "bars": 20
+   "bars": 21
   },
   {
    "coin": "SOL",
@@ -93,7 +85,7 @@
    "entry": 60.388,
    "stop": 58.576359999999994,
    "tp": 69.44619999999999,
-   "bars": 0
+   "bars": 1
   },
   {
    "coin": "BNB",
@@ -101,17 +93,10 @@
    "entry": 463.64,
    "stop": 449.7308,
    "tp": 533.1859999999999,
-   "bars": 0
+   "bars": 1
   }
  ],
  "recent": [
-  {
-   "coin": "ADA",
-   "dir": "L",
-   "R": -1.053,
-   "why": "STOP",
-   "closed": "2026-12-20 00:00:00+00:00"
-  },
   {
    "coin": "DOGE",
    "dir": "L",
@@ -188,6 +173,13 @@
    "R": -1.053,
    "why": "STOP",
    "closed": "2026-12-28 12:00:00+00:00"
+  },
+  {
+   "coin": "ADA",
+   "dir": "S",
+   "R": -1.054,
+   "why": "STOP",
+   "closed": "2026-12-31 00:00:00+00:00"
   }
  ]
 }

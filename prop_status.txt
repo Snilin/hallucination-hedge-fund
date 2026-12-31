@@ -1,21 +1,19 @@
 MAJORS CHALLENGE - forward paper trade
-started 2026-08-21 08:00:00+00:00  |  latest bar 2026-12-30 20:00:00+00:00  |  trades closed 45
+started 2026-08-21 08:00:00+00:00  |  latest bar 2026-12-31 00:00:00+00:00  |  trades closed 46
 
 account                 risk   equity   phase  status  W/L
 --------------------------------------------------------------
-BrightFunded-50bp      0.50%   -1.66%     1/2  active  10/35
+BrightFunded-50bp      0.50%   -2.17%     1/2  active  10/36
 BrightFunded-75bp      0.75%   -2.64%       -   BLOWN  10/35
 Breakout-50bp          0.50%   -6.14%       -   BLOWN  0/12
 Breakout-75bp          0.75%   -6.15%       -   BLOWN  0/8
 
-open positions (4/6):
-  S ADA   @ 0.1272  stop 0.1310  tp 0.1081  bar 26/84
-  S DOGE  @ 0.0486  stop 0.0501  tp 0.0413  bar 20/84
-  L SOL   @ 60.3880  stop 58.5764  tp 69.4462  bar 0/84
-  L BNB   @ 463.6400  stop 449.7308  tp 533.1860  bar 0/84
+open positions (3/6):
+  S DOGE  @ 0.0486  stop 0.0501  tp 0.0413  bar 21/84
+  L SOL   @ 60.3880  stop 58.5764  tp 69.4462  bar 1/84
+  L BNB   @ 463.6400  stop 449.7308  tp 533.1860  bar 1/84
 
 last closed:
-  L LINK  -1.05R  STOP
   S DOGE  -1.05R  STOP
   S ETH   -1.05R  STOP
   L DOGE  -1.05R  STOP
@@ -23,3 +21,4 @@ last closed:
   L XRP   -1.05R  STOP
   L ADA   -1.05R  STOP
   L BTC   -1.05R  STOP
+  S ADA   -1.05R  STOP
