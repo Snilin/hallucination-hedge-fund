@@ -1,6 +1,6 @@
 {
  "t0": "2026-08-19 11:00:00+00:00",
- "ts": "2026-12-31 22:00:00+00:00",
+ "ts": "2027-01-01 03:00:00+00:00",
  "equity": 827.2772320376603,
  "events": [
   {
@@ -3692,8 +3692,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-26 16:00:00+00:00",
    "open": true,
-   "cur": 5.5313,
-   "ts_check": "2026-12-31 22:00:00+00:00"
+   "cur": 5.5058,
+   "ts_check": "2027-01-01 03:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3704,8 +3704,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-26 16:00:00+00:00",
    "open": true,
-   "cur": 0.55307,
-   "ts_check": "2026-12-31 22:00:00+00:00"
+   "cur": 0.54917,
+   "ts_check": "2027-01-01 03:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3764,8 +3764,8 @@
    "stop_frac": 0.03,
    "opened": "2026-12-27 14:00:00+00:00",
    "open": true,
-   "cur": 0.046069,
-   "ts_check": "2026-12-31 22:00:00+00:00"
+   "cur": 0.046232,
+   "ts_check": "2027-01-01 03:00:00+00:00"
   },
   {
    "engine": 2,
@@ -3840,8 +3840,63 @@
    "stop_frac": 0.03,
    "opened": "2026-12-31 16:00:00+00:00",
    "open": true,
-   "cur": 0.06024,
-   "ts_check": "2026-12-31 22:00:00+00:00"
+   "cur": 0.0598,
+   "ts_check": "2027-01-01 03:00:00+00:00"
+  },
+  {
+   "engine": 2,
+   "coin": "ADA",
+   "side": "S",
+   "entry": 0.12466,
+   "stop": 0.1283998,
+   "stop_frac": 0.03,
+   "opened": "2027-01-01 03:00:00+00:00",
+   "open": true,
+   "cur": 0.12466
+  },
+  {
+   "engine": 2,
+   "coin": "JUP",
+   "side": "S",
+   "entry": 0.1896,
+   "stop": 0.195288,
+   "stop_frac": 0.03,
+   "opened": "2027-01-01 03:00:00+00:00",
+   "open": true,
+   "cur": 0.1896
+  },
+  {
+   "engine": 2,
+   "coin": "TRUMP",
+   "side": "S",
+   "entry": 0.73463,
+   "stop": 0.7566689,
+   "stop_frac": 0.03,
+   "opened": "2027-01-01 03:00:00+00:00",
+   "open": true,
+   "cur": 0.73463
+  },
+  {
+   "engine": 2,
+   "coin": "XPL",
+   "side": "S",
+   "entry": 0.024123,
+   "stop": 0.024846689999999998,
+   "stop_frac": 0.03,
+   "opened": "2027-01-01 03:00:00+00:00",
+   "open": true,
+   "cur": 0.024123
+  },
+  {
+   "engine": 2,
+   "coin": "USELESS",
+   "side": "S",
+   "entry": 0.097268,
+   "stop": 0.10018603999999999,
+   "stop_frac": 0.03,
+   "opened": "2027-01-01 03:00:00+00:00",
+   "open": true,
+   "cur": 0.097268
   }
  ],
  "closed": [
@@ -7638,8 +7693,8 @@
    "why": "TIMEOUT"
   }
  ],
- "alt_scan": "2026-12-31 16:00:00+00:00",
- "alt_scan_bar": "2026-12-31 12:00:00+00:00",
+ "alt_scan": "2027-01-01 03:00:00+00:00",
+ "alt_scan_bar": "2027-01-01 00:00:00+00:00",
  "hist": [
   [
    "2026-08-19 11:00:00+00:00",
@@ -10432,44 +10487,13 @@
   [
    "2026-12-31 22:00:00+00:00",
    852.0615
+  ],
+  [
+   "2027-01-01 03:00:00+00:00",
+   853.7282
   ]
  ],
  "trade_log": [
-  {
-   "ts": "2026-09-30 19:00:00+00:00",
-   "engine": 1,
-   "coin": "ETH",
-   "action": "close",
-   "note": "STOP -1.08R"
-  },
-  {
-   "ts": "2026-09-30 19:00:00+00:00",
-   "engine": 2,
-   "coin": "HYPE",
-   "action": "close",
-   "note": "STOP -1.09R"
-  },
-  {
-   "ts": "2026-10-01 02:00:00+00:00",
-   "engine": 1,
-   "coin": "ETH",
-   "action": "open",
-   "note": "LONG @2690.60 stop 2.00%"
-  },
-  {
-   "ts": "2026-10-01 02:00:00+00:00",
-   "engine": 2,
-   "coin": "MORPHO",
-   "action": "open",
-   "note": "SHORT @2.4973 stop +3% (12h clock)"
-  },
-  {
-   "ts": "2026-10-01 16:00:00+00:00",
-   "engine": 2,
-   "coin": "XPL",
-   "action": "open",
-   "note": "SHORT @0.0961 stop +3% (12h clock)"
-  },
   {
    "ts": "2026-10-02 01:00:00+00:00",
    "engine": 2,
@@ -12534,37 +12558,78 @@
    "coin": "RESOLV",
    "action": "close",
    "note": "TIMEOUT +10.84R"
+  },
+  {
+   "ts": "2027-01-01 03:00:00+00:00",
+   "engine": 2,
+   "coin": "ADA",
+   "action": "open",
+   "note": "SHORT @0.1247 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2027-01-01 03:00:00+00:00",
+   "engine": 2,
+   "coin": "JUP",
+   "action": "open",
+   "note": "SHORT @0.1896 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2027-01-01 03:00:00+00:00",
+   "engine": 2,
+   "coin": "TRUMP",
+   "action": "open",
+   "note": "SHORT @0.7346 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2027-01-01 03:00:00+00:00",
+   "engine": 2,
+   "coin": "XPL",
+   "action": "open",
+   "note": "SHORT @0.0241 stop +3% (12h clock)"
+  },
+  {
+   "ts": "2027-01-01 03:00:00+00:00",
+   "engine": 2,
+   "coin": "USELESS",
+   "action": "open",
+   "note": "SHORT @0.0973 stop +3% (12h clock)"
   }
  ],
  "watch": [
   {
-   "coin": "ADA",
+   "coin": "INJ",
    "bulls": 3,
-   "gap": 0.1,
+   "gap": 0.05,
    "veto": false
   },
   {
-   "coin": "XPL",
+   "coin": "kPEPE",
    "bulls": 3,
-   "gap": 0.52,
+   "gap": 0.14,
    "veto": false
   },
   {
-   "coin": "JUP",
+   "coin": "WLD",
    "bulls": 3,
-   "gap": 0.59,
+   "gap": 0.2,
    "veto": false
   },
   {
    "coin": "ATOM",
    "bulls": 3,
-   "gap": 0.83,
+   "gap": 0.66,
    "veto": false
   },
   {
-   "coin": "TRUMP",
+   "coin": "LIT",
    "bulls": 4,
-   "gap": 0.2,
+   "gap": 0.01,
+   "veto": false
+  },
+  {
+   "coin": "BCH",
+   "bulls": 4,
+   "gap": 0.33,
    "veto": false
   }
  ]
